@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hillside house model</title>
-<meta name="robots" content="noindex"><meta name="description" content="Interactive 3D model of a hillside house. Orbit the house, lift off the roof and upper floor like a doll's house, jump into rooms and walk around, move the sun by hour and season, switch brick, roof, floor and kitchen finishes, show room names, measure distances and look around every room in fully rendered 360 degree views. Architectural walkthrough in dark klinker brick, glass and charcoal roofs.">
+<meta name="robots" content="noindex"><meta name="description" content="Interactive 3D model of a hillside house. Orbit the house, lift off the roof and each floor like a doll's house, jump into rooms and walk around, move the sun by hour and season, switch brick, roof, floor and kitchen finishes, show room names, measure distances and look around every room in fully rendered 360 degree views. Architectural walkthrough in dark klinker brick, glass and charcoal roofs.">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#dfe5e6,#14191b);--panel:light-dark(#fffffff2,#1d2426f2);--ink:light-dark(#1b2224,#edf1f1);--mute:light-dark(#536064,#a3b0b3);--on:light-dark(#1f3a40,#cfe3e4);--onink:light-dark(#fff,#12292d);--line:light-dark(#c9d1d3,#364144)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -25,7 +25,7 @@ button[aria-pressed=true]{background:var(--on);color:var(--onink);border-color:v
 </style></head><body>
 <div id="stage"><canvas id="c" tabindex="0" aria-label="3D house model. In walk mode use arrow keys or W A S D to move."></canvas><div id="hint" hidden></div>
 <div id="pad"><button data-k="f" aria-label="Walk forward">↑</button><button data-k="l" aria-label="Turn left">←</button><button data-k="b" aria-label="Walk back">↓</button><button data-k="r" aria-label="Turn right">→</button></div>
-<div id="mode" hidden role="group" aria-label="How to view this room"><button id="m-360" aria-pressed="true">360° view</button><button id="m-walk" aria-pressed="false">Walk</button></div><div id="tags"></div><div id="note">Artist’s impression, not for construction</div><section id="fin" aria-label="Finishes" hidden></section>
+<div id="mode" hidden role="group" aria-label="How to view this room"><button id="m-360" aria-pressed="true">360° view</button><button id="m-walk" aria-pressed="false">Walk</button></div><div id="tags"></div><div id="note">Concept design, not for construction</div><section id="fin" aria-label="Finishes" hidden></section>
 <div id="load"><h1>Hillside house</h1><p id="msg">Loading the house…</p></div></div>
 <div class="bar"><div class="row" id="views"></div><div class="row" id="layers"></div>
 <div class="row"><div class="sun"><label for="hr">Sun</label><input id="hr" type="range" min="5.5" max="21.5" step="0.25" value="8.5"><output id="ho" for="hr">08:30</output></div><button id="s0" aria-pressed="true">December</button><button id="s1" aria-pressed="false">June</button></div></div>
