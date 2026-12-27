@@ -489,7 +489,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461402.905497685
+2461402.9235069444
   9
 $TDUCREATE
  40
@@ -497,7 +497,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461402.905509259
+2461402.9235069444
   9
 $TDUUPDATE
  40
@@ -549,7 +549,7 @@ $SPLINESEGS
   9
 $HANDSEED
   5
-57CB
+57CD
   9
 $SURFTAB1
  70
@@ -929,11 +929,11 @@ $PSTYLEMODE
   9
 $FINGERPRINTGUID
   2
-{F02FC678-7745-4C1A-8E8A-59267D0743A5}
+{9C3CB9AE-6F42-40FD-9C5C-2584BC720FBB}
   9
 $VERSIONGUID
   2
-{7D45DF78-3693-4804-8FC4-B2C934BB3665}
+{783F820F-C4F2-4BED-A36A-4250E8C79118}
   9
 $EXTNAMES
 290
@@ -1323,9 +1323,9 @@ ISM
   0
 CLASS
   1
-ACDBPLACEHOLDER
+LAYOUT
   2
-AcDbPlaceHolder
+AcDbLayout
   3
 ObjectDBX Classes
  90
@@ -1339,9 +1339,9 @@ ObjectDBX Classes
   0
 CLASS
   1
-LAYOUT
+ACDBPLACEHOLDER
   2
-AcDbLayout
+AcDbPlaceHolder
   3
 ObjectDBX Classes
  90
@@ -3493,7 +3493,7 @@ ACAD
   0
 APPID
   5
-57C8
+57CA
 330
 3
 100
@@ -3507,7 +3507,7 @@ HATCHBACKGROUNDCOLOR
   0
 APPID
   5
-57C9
+57CB
 330
 3
 100
@@ -303269,9 +303269,9 @@ AcDbPolyFaceMesh
  70
 64
  71
-52
+8
  72
-56
+6
   0
 VERTEX
   5
@@ -303287,9 +303287,9 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-3.38
+13.48
  20
--3.75
+-3.1
  30
 117.5
  70
@@ -303309,9 +303309,9 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-3.38
+13.48
  20
--3.47
+3.0
  30
 117.5
  70
@@ -303331,9 +303331,9 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-8.08
+13.76
  20
--3.47
+3.0
  30
 117.5
  70
@@ -303353,9 +303353,9 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-8.08
+13.76
  20
--3.75
+-3.1
  30
 117.5
  70
@@ -303375,11 +303375,11 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-3.38
+13.48
  20
--3.75
+-3.1
  30
-120.5
+120.25
  70
 192
   0
@@ -303397,11 +303397,11 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-8.08
+13.76
  20
--3.75
+-3.1
  30
-120.5
+120.25
  70
 192
   0
@@ -303419,11 +303419,11 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-8.08
+13.76
  20
--3.47
+3.0
  30
-120.5
+120.25
  70
 192
   0
@@ -303441,979 +303441,11 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-3.38
+13.48
  20
--3.47
+3.0
  30
-120.5
- 70
-192
-  0
-VERTEX
-  5
-52D6
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-8.08
- 20
--3.75
- 30
-119.6
- 70
-192
-  0
-VERTEX
-  5
-52D7
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-8.08
- 20
--3.47
- 30
-119.6
- 70
-192
-  0
-VERTEX
-  5
-52D8
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-8.93
- 20
--3.47
- 30
-119.6
- 70
-192
-  0
-VERTEX
-  5
-52D9
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-8.93
- 20
--3.75
- 30
-119.6
- 70
-192
-  0
-VERTEX
-  5
-52DC
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-8.93
- 20
--3.75
- 30
-120.5
- 70
-192
-  0
-VERTEX
-  5
-52DD
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-8.93
- 20
--3.47
- 30
-120.5
- 70
-192
-  0
-VERTEX
-  5
-52F4
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-8.93
- 20
--3.75
- 30
-117.5
- 70
-192
-  0
-VERTEX
-  5
-52F5
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-8.93
- 20
--3.47
- 30
-117.5
- 70
-192
-  0
-VERTEX
-  5
-52F6
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-10.33
- 20
--3.47
- 30
-117.5
- 70
-192
-  0
-VERTEX
-  5
-52F7
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-10.33
- 20
--3.75
- 30
-117.5
- 70
-192
-  0
-VERTEX
-  5
-52FA
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-10.33
- 20
--3.75
- 30
-120.5
- 70
-192
-  0
-VERTEX
-  5
-52FB
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-10.33
- 20
--3.47
- 30
-120.5
- 70
-192
-  0
-VERTEX
-  5
-5312
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-4.4
- 20
--3.75
- 30
-122.892
- 70
-192
-  0
-VERTEX
-  5
-5313
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-4.4
- 20
--3.47
- 30
-122.892
- 70
-192
-  0
-VERTEX
-  5
-5314
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.38
- 20
--3.47
- 30
-123.184
- 70
-192
-  0
-VERTEX
-  5
-5318
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.38
- 20
--3.75
- 30
-123.184
- 70
-192
-  0
-VERTEX
-  5
-531B
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-4.4
- 20
--3.47
- 30
-120.5
- 70
-192
-  0
-VERTEX
-  5
-531C
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-4.4
- 20
--3.75
- 30
-120.5
- 70
-192
-  0
-VERTEX
-  5
-5336
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.64
- 20
--4.23
- 30
-123.11
- 70
-192
-  0
-VERTEX
-  5
-5337
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.64
- 20
--3.75
- 30
-123.11
- 70
-192
-  0
-VERTEX
-  5
-533C
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.38
- 20
--4.23
- 30
-123.184
- 70
-192
-  0
-VERTEX
-  5
-533F
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.64
- 20
--3.75
- 30
-117.5
- 70
-192
-  0
-VERTEX
-  5
-5340
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.64
- 20
--4.23
- 30
-117.5
- 70
-192
-  0
-VERTEX
-  5
-5342
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.38
- 20
--4.23
- 30
-117.5
- 70
-192
-  0
-VERTEX
-  5
-535A
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.38
- 20
--5.95
- 30
-119.62
- 70
-192
-  0
-VERTEX
-  5
-535B
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.38
- 20
--4.23
- 30
-119.62
- 70
-192
-  0
-VERTEX
-  5
-535C
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.64
- 20
--4.23
- 30
-119.62
- 70
-192
-  0
-VERTEX
-  5
-535D
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.64
- 20
--5.95
- 30
-119.62
- 70
-192
-  0
-VERTEX
-  5
-535F
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.38
- 20
--5.95
- 30
-120.3
- 70
-192
-  0
-VERTEX
-  5
-5360
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.64
- 20
--5.95
- 30
-120.3
- 70
-192
-  0
-VERTEX
-  5
-5361
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.64
- 20
--4.23
- 30
-120.3
- 70
-192
-  0
-VERTEX
-  5
-5362
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.38
- 20
--4.23
- 30
-120.3
- 70
-192
-  0
-VERTEX
-  5
-5378
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.64
- 20
--5.95
- 30
-123.11
- 70
-192
-  0
-VERTEX
-  5
-537E
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.38
- 20
--5.95
- 30
-123.184
- 70
-192
-  0
-VERTEX
-  5
-5380
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.38
- 20
--4.23
- 30
-122.5
- 70
-192
-  0
-VERTEX
-  5
-5381
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.64
- 20
--4.23
- 30
-122.5
- 70
-192
-  0
-VERTEX
-  5
-5382
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.64
- 20
--5.95
- 30
-122.5
- 70
-192
-  0
-VERTEX
-  5
-5384
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.38
- 20
--5.95
- 30
-122.5
- 70
-192
-  0
-VERTEX
-  5
-539C
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.64
- 20
--6.53
- 30
-123.11
- 70
-192
-  0
-VERTEX
-  5
-53A2
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.38
- 20
--6.53
- 30
-123.184
- 70
-192
-  0
-VERTEX
-  5
-53A4
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.38
- 20
--5.95
- 30
-117.5
- 70
-192
-  0
-VERTEX
-  5
-53A5
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.64
- 20
--5.95
- 30
-117.5
- 70
-192
-  0
-VERTEX
-  5
-53A6
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.64
- 20
--6.53
- 30
-117.5
- 70
-192
-  0
-VERTEX
-  5
-53A8
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.38
- 20
--6.53
- 30
-117.5
+120.25
  70
 192
   0
@@ -304585,6 +303617,86 @@ AcDbFaceRecord
  74
 8
   0
+SEQEND
+  5
+52B7
+330
+52B6
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+  0
+POLYLINE
+  5
+52D6
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbPolyFaceMesh
+ 66
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+64
+ 71
+52
+ 72
+56
+  0
+VERTEX
+  5
+52D8
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.38
+ 20
+-3.75
+ 30
+117.5
+ 70
+192
+  0
+VERTEX
+  5
+52D9
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.38
+ 20
+-3.47
+ 30
+117.5
+ 70
+192
+  0
 VERTEX
   5
 52DA
@@ -304595,23 +303707,83 @@ AcDbEntity
   8
 STRUCTURE-APPROVED-OR-MEASURED
 100
-AcDbFaceRecord
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
  10
-0.0
+8.08
  20
-0.0
+-3.47
  30
-0.0
+117.5
  70
-128
- 71
-9
- 72
-10
- 73
-11
- 74
-12
+192
+  0
+VERTEX
+  5
+52DB
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+8.08
+ 20
+-3.75
+ 30
+117.5
+ 70
+192
+  0
+VERTEX
+  5
+52DD
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.38
+ 20
+-3.75
+ 30
+120.5
+ 70
+192
+  0
+VERTEX
+  5
+52DE
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+8.08
+ 20
+-3.75
+ 30
+120.5
+ 70
+192
   0
 VERTEX
   5
@@ -304623,27 +303795,21 @@ AcDbEntity
   8
 STRUCTURE-APPROVED-OR-MEASURED
 100
-AcDbFaceRecord
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
  10
-0.0
+8.08
  20
-0.0
+-3.47
  30
-0.0
+120.5
  70
-128
- 71
-6
- 72
-13
- 73
-14
- 74
-7
+192
   0
 VERTEX
   5
-52E4
+52E0
 330
 17
 100
@@ -304651,27 +303817,21 @@ AcDbEntity
   8
 STRUCTURE-APPROVED-OR-MEASURED
 100
-AcDbFaceRecord
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
  10
-0.0
+3.38
  20
-0.0
+-3.47
  30
-0.0
+120.5
  70
-128
- 71
-9
- 72
-12
- 73
-13
- 74
-6
+192
   0
 VERTEX
   5
-52E9
+52F6
 330
 17
 100
@@ -304679,27 +303839,21 @@ AcDbEntity
   8
 STRUCTURE-APPROVED-OR-MEASURED
 100
-AcDbFaceRecord
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
  10
-0.0
+8.08
  20
-0.0
+-3.75
  30
-0.0
+119.6
  70
-128
- 71
-12
- 72
-11
- 73
-14
- 74
-13
+192
   0
 VERTEX
   5
-52EE
+52F7
 330
 17
 100
@@ -304707,51 +303861,17 @@ AcDbEntity
   8
 STRUCTURE-APPROVED-OR-MEASURED
 100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-11
- 72
-10
- 73
-7
- 74
-14
-  0
-VERTEX
-  5
-52F3
-330
-17
+AcDbVertex
 100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
+AcDbPolyFaceMeshVertex
  10
-0.0
+8.08
  20
-0.0
+-3.47
  30
-0.0
+119.6
  70
-128
- 71
-10
- 72
-9
- 73
-6
- 74
-7
+192
   0
 VERTEX
   5
@@ -304763,23 +303883,61 @@ AcDbEntity
   8
 STRUCTURE-APPROVED-OR-MEASURED
 100
-AcDbFaceRecord
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
  10
-0.0
+8.93
  20
-0.0
+-3.47
  30
-0.0
+119.6
  70
-128
- 71
-15
- 72
-16
- 73
+192
+  0
+VERTEX
+  5
+52F9
+330
 17
- 74
-18
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+8.93
+ 20
+-3.75
+ 30
+119.6
+ 70
+192
+  0
+VERTEX
+  5
+52FC
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+8.93
+ 20
+-3.75
+ 30
+120.5
+ 70
+192
   0
 VERTEX
   5
@@ -304791,27 +303949,21 @@ AcDbEntity
   8
 STRUCTURE-APPROVED-OR-MEASURED
 100
-AcDbFaceRecord
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
  10
-0.0
+8.93
  20
-0.0
+-3.47
  30
-0.0
+120.5
  70
-128
- 71
-13
- 72
-19
- 73
-20
- 74
-14
+192
   0
 VERTEX
   5
-5302
+5314
 330
 17
 100
@@ -304819,107 +303971,17 @@ AcDbEntity
   8
 STRUCTURE-APPROVED-OR-MEASURED
 100
-AcDbFaceRecord
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
  10
-0.0
+8.93
  20
-0.0
+-3.75
  30
-0.0
+117.5
  70
-128
- 71
-15
- 72
-18
- 73
-19
- 74
-13
-  0
-VERTEX
-  5
-5307
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-18
- 72
-17
- 73
-20
- 74
-19
-  0
-VERTEX
-  5
-530C
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-17
- 72
-16
- 73
-14
- 74
-20
-  0
-VERTEX
-  5
-5311
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-16
- 72
-15
- 73
-13
- 74
-14
+192
   0
 VERTEX
   5
@@ -304931,25 +303993,813 @@ AcDbEntity
   8
 STRUCTURE-APPROVED-OR-MEASURED
 100
-AcDbFaceRecord
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
  10
-0.0
+8.93
  20
-0.0
+-3.47
  30
-0.0
+117.5
  70
-128
- 71
-21
- 72
-22
- 73
-23
+192
   0
 VERTEX
   5
-5319
+5316
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+10.33
+ 20
+-3.47
+ 30
+117.5
+ 70
+192
+  0
+VERTEX
+  5
+5317
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+10.33
+ 20
+-3.75
+ 30
+117.5
+ 70
+192
+  0
+VERTEX
+  5
+531A
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+10.33
+ 20
+-3.75
+ 30
+120.5
+ 70
+192
+  0
+VERTEX
+  5
+531B
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+10.33
+ 20
+-3.47
+ 30
+120.5
+ 70
+192
+  0
+VERTEX
+  5
+5332
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+4.4
+ 20
+-3.75
+ 30
+122.892
+ 70
+192
+  0
+VERTEX
+  5
+5333
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+4.4
+ 20
+-3.47
+ 30
+122.892
+ 70
+192
+  0
+VERTEX
+  5
+5334
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.38
+ 20
+-3.47
+ 30
+123.184
+ 70
+192
+  0
+VERTEX
+  5
+5338
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.38
+ 20
+-3.75
+ 30
+123.184
+ 70
+192
+  0
+VERTEX
+  5
+533B
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+4.4
+ 20
+-3.47
+ 30
+120.5
+ 70
+192
+  0
+VERTEX
+  5
+533C
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+4.4
+ 20
+-3.75
+ 30
+120.5
+ 70
+192
+  0
+VERTEX
+  5
+5356
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.64
+ 20
+-4.23
+ 30
+123.11
+ 70
+192
+  0
+VERTEX
+  5
+5357
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.64
+ 20
+-3.75
+ 30
+123.11
+ 70
+192
+  0
+VERTEX
+  5
+535C
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.38
+ 20
+-4.23
+ 30
+123.184
+ 70
+192
+  0
+VERTEX
+  5
+535F
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.64
+ 20
+-3.75
+ 30
+117.5
+ 70
+192
+  0
+VERTEX
+  5
+5360
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.64
+ 20
+-4.23
+ 30
+117.5
+ 70
+192
+  0
+VERTEX
+  5
+5362
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.38
+ 20
+-4.23
+ 30
+117.5
+ 70
+192
+  0
+VERTEX
+  5
+537A
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.38
+ 20
+-5.95
+ 30
+119.62
+ 70
+192
+  0
+VERTEX
+  5
+537B
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.38
+ 20
+-4.23
+ 30
+119.62
+ 70
+192
+  0
+VERTEX
+  5
+537C
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.64
+ 20
+-4.23
+ 30
+119.62
+ 70
+192
+  0
+VERTEX
+  5
+537D
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.64
+ 20
+-5.95
+ 30
+119.62
+ 70
+192
+  0
+VERTEX
+  5
+537F
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.38
+ 20
+-5.95
+ 30
+120.3
+ 70
+192
+  0
+VERTEX
+  5
+5380
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.64
+ 20
+-5.95
+ 30
+120.3
+ 70
+192
+  0
+VERTEX
+  5
+5381
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.64
+ 20
+-4.23
+ 30
+120.3
+ 70
+192
+  0
+VERTEX
+  5
+5382
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.38
+ 20
+-4.23
+ 30
+120.3
+ 70
+192
+  0
+VERTEX
+  5
+5398
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.64
+ 20
+-5.95
+ 30
+123.11
+ 70
+192
+  0
+VERTEX
+  5
+539E
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.38
+ 20
+-5.95
+ 30
+123.184
+ 70
+192
+  0
+VERTEX
+  5
+53A0
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.38
+ 20
+-4.23
+ 30
+122.5
+ 70
+192
+  0
+VERTEX
+  5
+53A1
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.64
+ 20
+-4.23
+ 30
+122.5
+ 70
+192
+  0
+VERTEX
+  5
+53A2
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.64
+ 20
+-5.95
+ 30
+122.5
+ 70
+192
+  0
+VERTEX
+  5
+53A4
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.38
+ 20
+-5.95
+ 30
+122.5
+ 70
+192
+  0
+VERTEX
+  5
+53BC
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.64
+ 20
+-6.53
+ 30
+123.11
+ 70
+192
+  0
+VERTEX
+  5
+53C2
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.38
+ 20
+-6.53
+ 30
+123.184
+ 70
+192
+  0
+VERTEX
+  5
+53C4
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.38
+ 20
+-5.95
+ 30
+117.5
+ 70
+192
+  0
+VERTEX
+  5
+53C5
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.64
+ 20
+-5.95
+ 30
+117.5
+ 70
+192
+  0
+VERTEX
+  5
+53C6
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.64
+ 20
+-6.53
+ 30
+117.5
+ 70
+192
+  0
+VERTEX
+  5
+53C8
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.38
+ 20
+-6.53
+ 30
+117.5
+ 70
+192
+  0
+VERTEX
+  5
+52DC
 330
 17
 100
@@ -304967,11 +304817,349 @@ AcDbFaceRecord
  70
 128
  71
-21
+1
  72
-23
+2
  73
-24
+3
+ 74
+4
+  0
+VERTEX
+  5
+52E1
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+5
+ 72
+6
+ 73
+7
+ 74
+8
+  0
+VERTEX
+  5
+52E6
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+1
+ 72
+4
+ 73
+6
+ 74
+5
+  0
+VERTEX
+  5
+52EB
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+4
+ 72
+3
+ 73
+7
+ 74
+6
+  0
+VERTEX
+  5
+52F0
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+3
+ 72
+2
+ 73
+8
+ 74
+7
+  0
+VERTEX
+  5
+52F5
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+2
+ 72
+1
+ 73
+5
+ 74
+8
+  0
+VERTEX
+  5
+52FA
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+9
+ 72
+10
+ 73
+11
+ 74
+12
+  0
+VERTEX
+  5
+52FF
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+6
+ 72
+13
+ 73
+14
+ 74
+7
+  0
+VERTEX
+  5
+5304
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+9
+ 72
+12
+ 73
+13
+ 74
+6
+  0
+VERTEX
+  5
+5309
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+12
+ 72
+11
+ 73
+14
+ 74
+13
+  0
+VERTEX
+  5
+530E
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+11
+ 72
+10
+ 73
+7
+ 74
+14
+  0
+VERTEX
+  5
+5313
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+10
+ 72
+9
+ 73
+6
+ 74
+7
+  0
+VERTEX
+  5
+5318
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+15
+ 72
+16
+ 73
+17
+ 74
+18
   0
 VERTEX
   5
@@ -304993,69 +305181,17 @@ AcDbFaceRecord
  70
 128
  71
-8
+13
  72
-25
+19
  73
-26
-  0
-VERTEX
-  5
-5321
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-5
- 72
-8
- 73
-26
-  0
-VERTEX
-  5
-5326
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-26
- 72
-25
- 73
-22
+20
  74
-21
+14
   0
 VERTEX
   5
-532B
+5322
 330
 17
 100
@@ -305073,17 +305209,17 @@ AcDbFaceRecord
  70
 128
  71
-25
+15
  72
-8
+18
  73
-23
+19
  74
-22
+13
   0
 VERTEX
   5
-5330
+5327
 330
 17
 100
@@ -305101,13 +305237,69 @@ AcDbFaceRecord
  70
 128
  71
-8
+18
  72
-5
+17
  73
-24
+20
  74
-23
+19
+  0
+VERTEX
+  5
+532C
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+17
+ 72
+16
+ 73
+14
+ 74
+20
+  0
+VERTEX
+  5
+5331
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+16
+ 72
+15
+ 73
+13
+ 74
+14
   0
 VERTEX
   5
@@ -305129,13 +305321,11 @@ AcDbFaceRecord
  70
 128
  71
-5
- 72
-26
- 73
 21
- 74
-24
+ 72
+22
+ 73
+23
   0
 VERTEX
   5
@@ -305157,9 +305347,9 @@ AcDbFaceRecord
  70
 128
  71
-27
+21
  72
-28
+23
  73
 24
   0
@@ -305183,11 +305373,11 @@ AcDbFaceRecord
  70
 128
  71
-27
+8
  72
-24
+25
  73
-29
+26
   0
 VERTEX
   5
@@ -305209,15 +305399,15 @@ AcDbFaceRecord
  70
 128
  71
-1
+5
  72
-30
+8
  73
-31
+26
   0
 VERTEX
   5
-5345
+5346
 330
 17
 100
@@ -305235,43 +305425,17 @@ AcDbFaceRecord
  70
 128
  71
-32
+26
  72
-1
+25
  73
-31
-  0
-VERTEX
-  5
-534A
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-31
- 72
-30
- 73
-28
+22
  74
-27
+21
   0
 VERTEX
   5
-534F
+534B
 330
 17
 100
@@ -305289,17 +305453,45 @@ AcDbFaceRecord
  70
 128
  71
-30
+25
  72
-1
+8
+ 73
+23
+ 74
+22
+  0
+VERTEX
+  5
+5350
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+8
+ 72
+5
  73
 24
  74
-28
+23
   0
 VERTEX
   5
-5354
+5355
 330
 17
 100
@@ -305317,11 +305509,11 @@ AcDbFaceRecord
  70
 128
  71
-1
+5
  72
-32
+26
  73
-29
+21
  74
 24
   0
@@ -305345,6 +305537,194 @@ AcDbFaceRecord
  70
 128
  71
+27
+ 72
+28
+ 73
+24
+  0
+VERTEX
+  5
+535D
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+27
+ 72
+24
+ 73
+29
+  0
+VERTEX
+  5
+5361
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+1
+ 72
+30
+ 73
+31
+  0
+VERTEX
+  5
+5365
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+32
+ 72
+1
+ 73
+31
+  0
+VERTEX
+  5
+536A
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+31
+ 72
+30
+ 73
+28
+ 74
+27
+  0
+VERTEX
+  5
+536F
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+30
+ 72
+1
+ 73
+24
+ 74
+28
+  0
+VERTEX
+  5
+5374
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+1
+ 72
+32
+ 73
+29
+ 74
+24
+  0
+VERTEX
+  5
+5379
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
 32
  72
 31
@@ -305355,7 +305735,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-535E
+537E
 330
 17
 100
@@ -305380,198 +305760,6 @@ AcDbFaceRecord
 35
  74
 36
-  0
-VERTEX
-  5
-5363
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-37
- 72
-38
- 73
-39
- 74
-40
-  0
-VERTEX
-  5
-5368
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-33
- 72
-36
- 73
-38
- 74
-37
-  0
-VERTEX
-  5
-536D
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-36
- 72
-35
- 73
-39
- 74
-38
-  0
-VERTEX
-  5
-5372
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-35
- 72
-34
- 73
-40
- 74
-39
-  0
-VERTEX
-  5
-5377
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-34
- 72
-33
- 73
-37
- 74
-40
-  0
-VERTEX
-  5
-537B
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-41
- 72
-27
- 73
-29
-  0
-VERTEX
-  5
-537F
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-41
- 72
-29
- 73
-42
   0
 VERTEX
   5
@@ -305593,69 +305781,17 @@ AcDbFaceRecord
  70
 128
  71
-43
+37
  72
-44
+38
  73
-45
-  0
-VERTEX
-  5
-5387
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-46
- 72
-43
- 73
-45
-  0
-VERTEX
-  5
-538C
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-45
- 72
-44
- 73
-27
+39
  74
-41
+40
   0
 VERTEX
   5
-5391
+5388
 330
 17
 100
@@ -305673,17 +305809,17 @@ AcDbFaceRecord
  70
 128
  71
-44
+33
  72
-43
+36
  73
-29
+38
  74
-27
+37
   0
 VERTEX
   5
-5396
+538D
 330
 17
 100
@@ -305701,13 +305837,69 @@ AcDbFaceRecord
  70
 128
  71
-43
+36
  72
-46
+35
  73
-42
+39
  74
-29
+38
+  0
+VERTEX
+  5
+5392
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+35
+ 72
+34
+ 73
+40
+ 74
+39
+  0
+VERTEX
+  5
+5397
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+34
+ 72
+33
+ 73
+37
+ 74
+40
   0
 VERTEX
   5
@@ -305729,13 +305921,11 @@ AcDbFaceRecord
  70
 128
  71
-46
- 72
-45
- 73
 41
- 74
-42
+ 72
+27
+ 73
+29
   0
 VERTEX
   5
@@ -305757,9 +305947,9 @@ AcDbFaceRecord
  70
 128
  71
-47
- 72
 41
+ 72
+29
  73
 42
   0
@@ -305783,11 +305973,11 @@ AcDbFaceRecord
  70
 128
  71
-47
+43
  72
-42
+44
  73
-48
+45
   0
 VERTEX
   5
@@ -305809,15 +305999,15 @@ AcDbFaceRecord
  70
 128
  71
-49
+46
  72
-50
+43
  73
-51
+45
   0
 VERTEX
   5
-53AB
+53AC
 330
 17
 100
@@ -305835,43 +306025,17 @@ AcDbFaceRecord
  70
 128
  71
-52
+45
  72
-49
+44
  73
-51
-  0
-VERTEX
-  5
-53B0
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-51
- 72
-50
- 73
-41
+27
  74
-47
+41
   0
 VERTEX
   5
-53B5
+53B1
 330
 17
 100
@@ -305889,17 +306053,45 @@ AcDbFaceRecord
  70
 128
  71
-50
+44
  72
-49
+43
+ 73
+29
+ 74
+27
+  0
+VERTEX
+  5
+53B6
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+43
+ 72
+46
  73
 42
  74
-41
+29
   0
 VERTEX
   5
-53BA
+53BB
 330
 17
 100
@@ -305917,11 +306109,11 @@ AcDbFaceRecord
  70
 128
  71
-49
+46
  72
-52
+45
  73
-48
+41
  74
 42
   0
@@ -305945,6 +306137,194 @@ AcDbFaceRecord
  70
 128
  71
+47
+ 72
+41
+ 73
+42
+  0
+VERTEX
+  5
+53C3
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+47
+ 72
+42
+ 73
+48
+  0
+VERTEX
+  5
+53C7
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+49
+ 72
+50
+ 73
+51
+  0
+VERTEX
+  5
+53CB
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+52
+ 72
+49
+ 73
+51
+  0
+VERTEX
+  5
+53D0
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+51
+ 72
+50
+ 73
+41
+ 74
+47
+  0
+VERTEX
+  5
+53D5
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+50
+ 72
+49
+ 73
+42
+ 74
+41
+  0
+VERTEX
+  5
+53DA
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+49
+ 72
+52
+ 73
+48
+ 74
+42
+  0
+VERTEX
+  5
+53DF
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
 52
  72
 51
@@ -305955,9 +306335,9 @@ AcDbFaceRecord
   0
 SEQEND
   5
-52B7
+52D7
 330
-52B6
+52D6
 100
 AcDbEntity
   8
@@ -305965,7 +306345,7 @@ STRUCTURE-APPROVED-OR-MEASURED
   0
 POLYLINE
   5
-53C0
+53E0
 330
 17
 100
@@ -305991,7 +306371,7 @@ AcDbPolyFaceMesh
   0
 VERTEX
   5
-53C2
+53E2
 330
 17
 100
@@ -306013,7 +306393,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-53C3
+53E3
 330
 17
 100
@@ -306035,7 +306415,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-53C4
+53E4
 330
 17
 100
@@ -306057,7 +306437,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-53C8
+53E8
 330
 17
 100
@@ -306079,7 +306459,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-53CA
+53EA
 330
 17
 100
@@ -306101,7 +306481,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-53CB
+53EB
 330
 17
 100
@@ -306123,7 +306503,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-53CC
+53EC
 330
 17
 100
@@ -306145,7 +306525,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-53CE
+53EE
 330
 17
 100
@@ -306164,194 +306544,6 @@ AcDbPolyFaceMeshVertex
 119.74
  70
 192
-  0
-VERTEX
-  5
-53C5
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-1
- 72
-2
- 73
-3
-  0
-VERTEX
-  5
-53C9
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-1
- 72
-3
- 73
-4
-  0
-VERTEX
-  5
-53CD
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-5
- 72
-6
- 73
-7
-  0
-VERTEX
-  5
-53D1
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-8
- 72
-5
- 73
-7
-  0
-VERTEX
-  5
-53D6
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-7
- 72
-6
- 73
-2
- 74
-1
-  0
-VERTEX
-  5
-53DB
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-6
- 72
-5
- 73
-3
- 74
-2
-  0
-VERTEX
-  5
-53E0
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-5
- 72
-8
- 73
-4
- 74
-3
   0
 VERTEX
   5
@@ -306373,229 +306565,15 @@ AcDbFaceRecord
  70
 128
  71
-8
+1
  72
-7
+2
  73
-1
- 74
-4
-  0
-SEQEND
-  5
-53C1
-330
-53C0
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-  0
-POLYLINE
-  5
-53E6
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbPolyFaceMesh
- 66
-1
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-64
- 71
-8
- 72
-6
-  0
-VERTEX
-  5
-53E8
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-2.43
- 20
--6.53
- 30
-119.7
- 70
-192
+3
   0
 VERTEX
   5
 53E9
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-2.43
- 20
--3.98
- 30
-119.7
- 70
-192
-  0
-VERTEX
-  5
-53EA
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.38
- 20
--3.98
- 30
-119.7
- 70
-192
-  0
-VERTEX
-  5
-53EB
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.38
- 20
--6.53
- 30
-119.7
- 70
-192
-  0
-VERTEX
-  5
-53ED
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-2.43
- 20
--6.53
- 30
-119.88
- 70
-192
-  0
-VERTEX
-  5
-53EE
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.38
- 20
--6.53
- 30
-119.88
- 70
-192
-  0
-VERTEX
-  5
-53EF
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.38
- 20
--3.98
- 30
-119.88
- 70
-192
-  0
-VERTEX
-  5
-53F0
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-2.43
- 20
--3.98
- 30
-119.88
- 70
-192
-  0
-VERTEX
-  5
-53EC
 330
 17
 100
@@ -306615,11 +306593,35 @@ AcDbFaceRecord
  71
 1
  72
-2
- 73
 3
- 74
+ 73
 4
+  0
+VERTEX
+  5
+53ED
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+5
+ 72
+6
+ 73
+7
   0
 VERTEX
   5
@@ -306641,13 +306643,11 @@ AcDbFaceRecord
  70
 128
  71
-5
+8
  72
-6
+5
  73
 7
- 74
-8
   0
 VERTEX
   5
@@ -306669,13 +306669,13 @@ AcDbFaceRecord
  70
 128
  71
-1
+7
  72
-4
- 73
 6
+ 73
+2
  74
-5
+1
   0
 VERTEX
   5
@@ -306697,13 +306697,13 @@ AcDbFaceRecord
  70
 128
  71
-4
- 72
-3
- 73
-7
- 74
 6
+ 72
+5
+ 73
+3
+ 74
+2
   0
 VERTEX
   5
@@ -306725,13 +306725,13 @@ AcDbFaceRecord
  70
 128
  71
-3
+5
  72
-2
- 73
 8
+ 73
+4
  74
-7
+3
   0
 VERTEX
   5
@@ -306753,19 +306753,19 @@ AcDbFaceRecord
  70
 128
  71
-2
- 72
-1
- 73
-5
- 74
 8
+ 72
+7
+ 73
+1
+ 74
+4
   0
 SEQEND
   5
-53E7
+53E1
 330
-53E6
+53E0
 100
 AcDbEntity
   8
@@ -306793,9 +306793,9 @@ AcDbPolyFaceMesh
  70
 64
  71
-78
+8
  72
-76
+6
   0
 VERTEX
   5
@@ -306811,11 +306811,11 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-1.1
+2.43
  20
--13.3
+-6.53
  30
-120.715
+119.7
  70
 192
   0
@@ -306833,11 +306833,11 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-1.1
+2.43
  20
--9.15
+-3.98
  30
-120.715
+119.7
  70
 192
   0
@@ -306855,11 +306855,55 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-0.81
+3.38
  20
--9.15
+-3.98
  30
-120.632
+119.7
+ 70
+192
+  0
+VERTEX
+  5
+540B
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.38
+ 20
+-6.53
+ 30
+119.7
+ 70
+192
+  0
+VERTEX
+  5
+540D
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+2.43
+ 20
+-6.53
+ 30
+119.88
  70
 192
   0
@@ -306877,11 +306921,33 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-0.81
+3.38
  20
--13.3
+-6.53
  30
-120.632
+119.88
+ 70
+192
+  0
+VERTEX
+  5
+540F
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.38
+ 20
+-3.98
+ 30
+119.88
  70
 192
   0
@@ -306899,13 +306965,41 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-0.81
+2.43
  20
--9.15
+-3.98
  30
-117.5
+119.88
  70
 192
+  0
+VERTEX
+  5
+540C
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+1
+ 72
+2
+ 73
+3
+ 74
+4
   0
 VERTEX
   5
@@ -306917,21 +307011,175 @@ AcDbEntity
   8
 STRUCTURE-APPROVED-OR-MEASURED
 100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
+AcDbFaceRecord
  10
-1.1
+0.0
  20
--9.15
+0.0
  30
-117.5
+0.0
  70
-192
+128
+ 71
+5
+ 72
+6
+ 73
+7
+ 74
+8
   0
 VERTEX
   5
-5412
+5416
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+1
+ 72
+4
+ 73
+6
+ 74
+5
+  0
+VERTEX
+  5
+541B
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+4
+ 72
+3
+ 73
+7
+ 74
+6
+  0
+VERTEX
+  5
+5420
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+3
+ 72
+2
+ 73
+8
+ 74
+7
+  0
+VERTEX
+  5
+5425
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+2
+ 72
+1
+ 73
+5
+ 74
+8
+  0
+SEQEND
+  5
+5407
+330
+5406
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+  0
+POLYLINE
+  5
+5426
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbPolyFaceMesh
+ 66
+1
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+64
+ 71
+70
+ 72
+70
+  0
+VERTEX
+  5
+5428
 330
 17
 100
@@ -306947,13 +307195,35 @@ AcDbPolyFaceMeshVertex
  20
 -13.3
  30
-117.5
+120.715
  70
 192
   0
 VERTEX
   5
-5414
+5429
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+1.1
+ 20
+-9.15
+ 30
+120.715
+ 70
+192
+  0
+VERTEX
+  5
+542A
 330
 17
 100
@@ -306967,53 +307237,9 @@ AcDbPolyFaceMeshVertex
  10
 0.81
  20
--13.3
- 30
-117.5
- 70
-192
-  0
-VERTEX
-  5
-542C
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-0.27
- 20
 -9.15
  30
-120.477
- 70
-192
-  0
-VERTEX
-  5
-542D
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-0.27
- 20
--6.05
- 30
-120.477
+120.632
  70
 192
   0
@@ -307031,11 +307257,55 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-0.0
+0.81
  20
--6.05
+-13.3
  30
-120.4
+120.632
+ 70
+192
+  0
+VERTEX
+  5
+5430
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+0.81
+ 20
+-9.15
+ 30
+117.5
+ 70
+192
+  0
+VERTEX
+  5
+5431
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+1.1
+ 20
+-9.15
+ 30
+117.5
  70
 192
   0
@@ -307053,11 +307323,11 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-0.0
+1.1
  20
--9.15
+-13.3
  30
-120.4
+117.5
  70
 192
   0
@@ -307075,6 +307345,116 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
+0.81
+ 20
+-13.3
+ 30
+117.5
+ 70
+192
+  0
+VERTEX
+  5
+544C
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+0.27
+ 20
+-9.15
+ 30
+120.477
+ 70
+192
+  0
+VERTEX
+  5
+544D
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+0.27
+ 20
+-6.05
+ 30
+120.477
+ 70
+192
+  0
+VERTEX
+  5
+544E
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+0.0
+ 20
+-6.05
+ 30
+120.4
+ 70
+192
+  0
+VERTEX
+  5
+5452
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+0.0
+ 20
+-9.15
+ 30
+120.4
+ 70
+192
+  0
+VERTEX
+  5
+5454
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
 0.0
  20
 -6.05
@@ -307085,7 +307465,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-5435
+5455
 330
 17
 100
@@ -307102,94 +307482,6 @@ AcDbPolyFaceMeshVertex
 -6.05
  30
 117.5
- 70
-192
-  0
-VERTEX
-  5
-5436
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-0.27
- 20
--9.15
- 30
-117.5
- 70
-192
-  0
-VERTEX
-  5
-5438
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-0.0
- 20
--9.15
- 30
-117.5
- 70
-192
-  0
-VERTEX
-  5
-5450
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-2.42
- 20
--6.32
- 30
-121.094
- 70
-192
-  0
-VERTEX
-  5
-5451
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-2.42
- 20
--6.05
- 30
-121.094
  70
 192
   0
@@ -307209,6 +307501,94 @@ AcDbPolyFaceMeshVertex
  10
 0.27
  20
+-9.15
+ 30
+117.5
+ 70
+192
+  0
+VERTEX
+  5
+5458
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+0.0
+ 20
+-9.15
+ 30
+117.5
+ 70
+192
+  0
+VERTEX
+  5
+5470
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+2.42
+ 20
+-6.32
+ 30
+121.094
+ 70
+192
+  0
+VERTEX
+  5
+5471
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+2.42
+ 20
+-6.05
+ 30
+121.094
+ 70
+192
+  0
+VERTEX
+  5
+5476
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+0.27
+ 20
 -6.32
  30
 120.477
@@ -307217,7 +307597,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-5459
+5479
 330
 17
 100
@@ -307239,7 +307619,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-545A
+547A
 330
 17
 100
@@ -307261,7 +307641,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-545C
+547C
 330
 17
 100
@@ -307283,7 +307663,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-5474
+5494
 330
 17
 100
@@ -307305,7 +307685,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-5475
+5495
 330
 17
 100
@@ -307327,7 +307707,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-5476
+5496
 330
 17
 100
@@ -307344,160 +307724,6 @@ AcDbPolyFaceMeshVertex
 -6.53
  30
 121.094
- 70
-192
-  0
-VERTEX
-  5
-547A
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-2.42
- 20
--6.8
- 30
-121.094
- 70
-192
-  0
-VERTEX
-  5
-547C
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-2.42
- 20
--6.53
- 30
-117.5
- 70
-192
-  0
-VERTEX
-  5
-547D
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.38
- 20
--6.53
- 30
-117.5
- 70
-192
-  0
-VERTEX
-  5
-547E
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.38
- 20
--6.8
- 30
-117.5
- 70
-192
-  0
-VERTEX
-  5
-5480
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-2.42
- 20
--6.8
- 30
-117.5
- 70
-192
-  0
-VERTEX
-  5
-5498
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-16.28
- 20
--3.83
- 30
-119.485
- 70
-192
-  0
-VERTEX
-  5
-5499
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-16.28
- 20
-0.0
- 30
-119.485
  70
 192
   0
@@ -307515,11 +307741,55 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-16.0
+2.42
  20
-0.0
+-6.8
  30
-119.566
+121.094
+ 70
+192
+  0
+VERTEX
+  5
+549C
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+2.42
+ 20
+-6.53
+ 30
+117.5
+ 70
+192
+  0
+VERTEX
+  5
+549D
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.38
+ 20
+-6.53
+ 30
+117.5
  70
 192
   0
@@ -307537,11 +307807,11 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-16.0
+3.38
  20
--3.83
+-6.8
  30
-119.566
+117.5
  70
 192
   0
@@ -307559,9 +307829,9 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-16.0
+2.42
  20
-0.0
+-6.8
  30
 117.5
  70
@@ -307569,29 +307839,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-54A1
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-16.28
- 20
-0.0
- 30
-117.5
- 70
-192
-  0
-VERTEX
-  5
-54A2
+54B8
 330
 17
 100
@@ -307607,13 +307855,35 @@ AcDbPolyFaceMeshVertex
  20
 -3.83
  30
-117.5
+119.485
  70
 192
   0
 VERTEX
   5
-54A4
+54B9
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+16.28
+ 20
+0.0
+ 30
+119.485
+ 70
+192
+  0
+VERTEX
+  5
+54BA
 330
 17
 100
@@ -307627,53 +307897,9 @@ AcDbPolyFaceMeshVertex
  10
 16.0
  20
--3.83
+0.0
  30
-117.5
- 70
-192
-  0
-VERTEX
-  5
-54BC
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-15.0
- 20
--5.08
- 30
-119.852
- 70
-192
-  0
-VERTEX
-  5
-54BD
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-15.0
- 20
--3.28
- 30
-119.852
+119.566
  70
 192
   0
@@ -307691,11 +307917,55 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-14.74
+16.0
  20
--3.28
+-3.83
  30
-119.927
+119.566
+ 70
+192
+  0
+VERTEX
+  5
+54C0
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+16.0
+ 20
+0.0
+ 30
+117.5
+ 70
+192
+  0
+VERTEX
+  5
+54C1
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+16.28
+ 20
+0.0
+ 30
+117.5
  70
 192
   0
@@ -307713,11 +307983,11 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-14.74
+16.28
  20
--5.08
+-3.83
  30
-119.927
+117.5
  70
 192
   0
@@ -307735,9 +308005,9 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-14.74
+16.0
  20
--3.28
+-3.83
  30
 117.5
  70
@@ -307745,29 +308015,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-54C5
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-15.0
- 20
--3.28
- 30
-117.5
- 70
-192
-  0
-VERTEX
-  5
-54C6
+54DC
 330
 17
 100
@@ -307783,13 +308031,35 @@ AcDbPolyFaceMeshVertex
  20
 -5.08
  30
-117.5
+119.852
  70
 192
   0
 VERTEX
   5
-54C8
+54DD
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+15.0
+ 20
+-3.28
+ 30
+119.852
+ 70
+192
+  0
+VERTEX
+  5
+54DE
 330
 17
 100
@@ -307803,53 +308073,9 @@ AcDbPolyFaceMeshVertex
  10
 14.74
  20
--5.08
+-3.28
  30
-117.5
- 70
-192
-  0
-VERTEX
-  5
-54E0
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-9.84
- 20
--6.53
- 30
-121.332
- 70
-192
-  0
-VERTEX
-  5
-54E1
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-9.84
- 20
--3.75
- 30
-121.332
+119.927
  70
 192
   0
@@ -307867,11 +308093,55 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-9.57
+14.74
  20
--3.75
+-5.08
  30
-121.409
+119.927
+ 70
+192
+  0
+VERTEX
+  5
+54E4
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+14.74
+ 20
+-3.28
+ 30
+117.5
+ 70
+192
+  0
+VERTEX
+  5
+54E5
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+15.0
+ 20
+-3.28
+ 30
+117.5
  70
 192
   0
@@ -307889,11 +308159,11 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-9.57
+15.0
  20
--6.53
+-5.08
  30
-121.409
+117.5
  70
 192
   0
@@ -307911,9 +308181,9 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-9.57
+14.74
  20
--3.75
+-5.08
  30
 117.5
  70
@@ -307921,29 +308191,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-54E9
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-9.84
- 20
--3.75
- 30
-117.5
- 70
-192
-  0
-VERTEX
-  5
-54EA
+5500
 330
 17
 100
@@ -307959,13 +308207,35 @@ AcDbPolyFaceMeshVertex
  20
 -6.53
  30
-117.5
+121.332
  70
 192
   0
 VERTEX
   5
-54EC
+5501
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+9.84
+ 20
+-3.75
+ 30
+121.332
+ 70
+192
+  0
+VERTEX
+  5
+5502
 330
 17
 100
@@ -307979,53 +308249,9 @@ AcDbPolyFaceMeshVertex
  10
 9.57
  20
--6.53
+-3.75
  30
-117.5
- 70
-192
-  0
-VERTEX
-  5
-5504
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-10.45
- 20
--6.82
- 30
-121.157
- 70
-192
-  0
-VERTEX
-  5
-5505
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-10.45
- 20
--6.55
- 30
-121.157
+121.409
  70
 192
   0
@@ -308043,11 +308269,55 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
+9.57
+ 20
+-6.53
+ 30
+121.409
+ 70
+192
+  0
+VERTEX
+  5
+5508
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+9.57
+ 20
+-3.75
+ 30
+117.5
+ 70
+192
+  0
+VERTEX
+  5
+5509
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
 9.84
  20
--6.55
+-3.75
  30
-121.332
+117.5
  70
 192
   0
@@ -308067,9 +308337,9 @@ AcDbPolyFaceMeshVertex
  10
 9.84
  20
--6.82
+-6.53
  30
-121.332
+117.5
  70
 192
   0
@@ -308087,9 +308357,9 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-9.84
+9.57
  20
--6.55
+-6.53
  30
 117.5
  70
@@ -308097,29 +308367,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-550D
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-10.45
- 20
--6.55
- 30
-117.5
- 70
-192
-  0
-VERTEX
-  5
-550E
+5524
 330
 17
 100
@@ -308135,13 +308383,35 @@ AcDbPolyFaceMeshVertex
  20
 -6.82
  30
-117.5
+121.157
  70
 192
   0
 VERTEX
   5
-5510
+5525
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+10.45
+ 20
+-6.55
+ 30
+121.157
+ 70
+192
+  0
+VERTEX
+  5
+5526
 330
 17
 100
@@ -308155,53 +308425,9 @@ AcDbPolyFaceMeshVertex
  10
 9.84
  20
--6.82
+-6.55
  30
-117.5
- 70
-192
-  0
-VERTEX
-  5
-5528
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-13.48
- 20
--3.1
- 30
-117.5
- 70
-192
-  0
-VERTEX
-  5
-5529
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-13.48
- 20
-3.0
- 30
-117.5
+121.332
  70
 192
   0
@@ -308219,17 +308445,17 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-13.76
+9.84
  20
-3.0
+-6.82
  30
-117.5
+121.332
  70
 192
   0
 VERTEX
   5
-552B
+552C
 330
 17
 100
@@ -308241,9 +308467,9 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-13.76
+9.84
  20
--3.1
+-6.55
  30
 117.5
  70
@@ -308263,11 +308489,11 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-13.48
+10.45
  20
--3.1
+-6.55
  30
-120.25
+117.5
  70
 192
   0
@@ -308285,33 +308511,11 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-13.76
+10.45
  20
--3.1
+-6.82
  30
-120.25
- 70
-192
-  0
-VERTEX
-  5
-552F
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-13.76
- 20
-3.0
- 30
-120.25
+117.5
  70
 192
   0
@@ -308329,53 +308533,9 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-13.48
+9.84
  20
-3.0
- 30
-120.25
- 70
-192
-  0
-VERTEX
-  5
-5546
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-10.33
- 20
--3.38
- 30
-117.5
- 70
-192
-  0
-VERTEX
-  5
-5547
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-10.33
- 20
--3.1
+-6.82
  30
 117.5
  70
@@ -308395,9 +308555,9 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-13.83
+10.33
  20
--3.1
+-3.38
  30
 117.5
  70
@@ -308417,9 +308577,31 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
+10.33
+ 20
+-3.1
+ 30
+117.5
+ 70
+192
+  0
+VERTEX
+  5
+554A
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
 13.83
  20
--3.38
+-3.1
  30
 117.5
  70
@@ -308439,33 +308621,11 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-10.33
- 20
--3.38
- 30
-120.1
- 70
-192
-  0
-VERTEX
-  5
-554C
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
 13.83
  20
 -3.38
  30
-120.1
+117.5
  70
 192
   0
@@ -308483,9 +308643,9 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-13.83
+10.33
  20
--3.1
+-3.38
  30
 120.1
  70
@@ -308505,7 +308665,29 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-10.33
+13.83
+ 20
+-3.38
+ 30
+120.1
+ 70
+192
+  0
+VERTEX
+  5
+554F
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+13.83
  20
 -3.1
  30
@@ -308515,7 +308697,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-540B
+5550
 330
 17
 100
@@ -308523,183 +308705,17 @@ AcDbEntity
   8
 STRUCTURE-APPROVED-OR-MEASURED
 100
-AcDbFaceRecord
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
  10
-0.0
+10.33
  20
-0.0
+-3.1
  30
-0.0
+120.1
  70
-128
- 71
-1
- 72
-2
- 73
-3
-  0
-VERTEX
-  5
-540F
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-1
- 72
-3
- 73
-4
-  0
-VERTEX
-  5
-5413
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-5
- 72
-6
- 73
-7
-  0
-VERTEX
-  5
-5417
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-8
- 72
-5
- 73
-7
-  0
-VERTEX
-  5
-541C
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-7
- 72
-6
- 73
-2
- 74
-1
-  0
-VERTEX
-  5
-5421
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-6
- 72
-5
- 73
-3
- 74
-2
-  0
-VERTEX
-  5
-5426
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-5
- 72
-8
- 73
-4
- 74
-3
+192
   0
 VERTEX
   5
@@ -308721,13 +308737,11 @@ AcDbFaceRecord
  70
 128
  71
-8
- 72
-7
- 73
 1
- 74
-4
+ 72
+2
+ 73
+3
   0
 VERTEX
   5
@@ -308749,11 +308763,11 @@ AcDbFaceRecord
  70
 128
  71
-9
+1
  72
-10
+3
  73
-11
+4
   0
 VERTEX
   5
@@ -308775,11 +308789,11 @@ AcDbFaceRecord
  70
 128
  71
-9
+5
  72
-11
+6
  73
-12
+7
   0
 VERTEX
   5
@@ -308801,15 +308815,15 @@ AcDbFaceRecord
  70
 128
  71
-13
+8
  72
-14
+5
  73
-15
+7
   0
 VERTEX
   5
-543B
+543C
 330
 17
 100
@@ -308827,43 +308841,17 @@ AcDbFaceRecord
  70
 128
  71
-16
+7
  72
-13
+6
  73
-15
-  0
-VERTEX
-  5
-5440
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-15
- 72
-14
- 73
-10
+2
  74
-9
+1
   0
 VERTEX
   5
-5445
+5441
 330
 17
 100
@@ -308881,17 +308869,17 @@ AcDbFaceRecord
  70
 128
  71
-14
+6
  72
-13
+5
  73
-11
+3
  74
-10
+2
   0
 VERTEX
   5
-544A
+5446
 330
 17
 100
@@ -308909,13 +308897,41 @@ AcDbFaceRecord
  70
 128
  71
-13
+5
  72
-16
+8
  73
-12
+4
  74
-11
+3
+  0
+VERTEX
+  5
+544B
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+8
+ 72
+7
+ 73
+1
+ 74
+4
   0
 VERTEX
   5
@@ -308937,13 +308953,11 @@ AcDbFaceRecord
  70
 128
  71
-16
- 72
-15
- 73
 9
- 74
-12
+ 72
+10
+ 73
+11
   0
 VERTEX
   5
@@ -308965,11 +308979,11 @@ AcDbFaceRecord
  70
 128
  71
-17
+9
  72
-18
+11
  73
-10
+12
   0
 VERTEX
   5
@@ -308991,11 +309005,11 @@ AcDbFaceRecord
  70
 128
  71
-17
+13
  72
-10
+14
  73
-19
+15
   0
 VERTEX
   5
@@ -309017,15 +309031,15 @@ AcDbFaceRecord
  70
 128
  71
-14
+16
  72
-20
+13
  73
-21
+15
   0
 VERTEX
   5
-545F
+5460
 330
 17
 100
@@ -309043,71 +309057,17 @@ AcDbFaceRecord
  70
 128
  71
-22
- 72
-14
- 73
-21
-  0
-VERTEX
-  5
-5464
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-21
- 72
-20
- 73
-18
- 74
-17
-  0
-VERTEX
-  5
-5469
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-20
+15
  72
 14
  73
 10
  74
-18
+9
   0
 VERTEX
   5
-546E
+5465
 330
 17
 100
@@ -309127,11 +309087,67 @@ AcDbFaceRecord
  71
 14
  72
-22
+13
  73
-19
+11
  74
 10
+  0
+VERTEX
+  5
+546A
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+13
+ 72
+16
+ 73
+12
+ 74
+11
+  0
+VERTEX
+  5
+546F
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+16
+ 72
+15
+ 73
+9
+ 74
+12
   0
 VERTEX
   5
@@ -309153,13 +309169,11 @@ AcDbFaceRecord
  70
 128
  71
-22
- 72
-21
- 73
 17
- 74
-19
+ 72
+18
+ 73
+10
   0
 VERTEX
   5
@@ -309181,11 +309195,11 @@ AcDbFaceRecord
  70
 128
  71
-23
+17
  72
-24
+10
  73
-25
+19
   0
 VERTEX
   5
@@ -309207,11 +309221,11 @@ AcDbFaceRecord
  70
 128
  71
-23
+14
  72
-25
+20
  73
-26
+21
   0
 VERTEX
   5
@@ -309233,15 +309247,15 @@ AcDbFaceRecord
  70
 128
  71
-27
+22
  72
-28
+14
  73
-29
+21
   0
 VERTEX
   5
-5483
+5484
 330
 17
 100
@@ -309259,43 +309273,17 @@ AcDbFaceRecord
  70
 128
  71
-30
+21
  72
-27
+20
  73
-29
-  0
-VERTEX
-  5
-5488
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-29
- 72
-28
- 73
-24
+18
  74
-23
+17
   0
 VERTEX
   5
-548D
+5489
 330
 17
 100
@@ -309313,17 +309301,17 @@ AcDbFaceRecord
  70
 128
  71
-28
+20
  72
-27
+14
  73
-25
+10
  74
-24
+18
   0
 VERTEX
   5
-5492
+548E
 330
 17
 100
@@ -309341,13 +309329,41 @@ AcDbFaceRecord
  70
 128
  71
-27
+14
  72
-30
+22
  73
-26
+19
  74
-25
+10
+  0
+VERTEX
+  5
+5493
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+22
+ 72
+21
+ 73
+17
+ 74
+19
   0
 VERTEX
   5
@@ -309369,13 +309385,11 @@ AcDbFaceRecord
  70
 128
  71
-30
- 72
-29
- 73
 23
- 74
-26
+ 72
+24
+ 73
+25
   0
 VERTEX
   5
@@ -309397,11 +309411,11 @@ AcDbFaceRecord
  70
 128
  71
-31
+23
  72
-32
+25
  73
-33
+26
   0
 VERTEX
   5
@@ -309423,11 +309437,11 @@ AcDbFaceRecord
  70
 128
  71
-31
+27
  72
-33
+28
  73
-34
+29
   0
 VERTEX
   5
@@ -309449,15 +309463,15 @@ AcDbFaceRecord
  70
 128
  71
-35
+30
  72
-36
+27
  73
-37
+29
   0
 VERTEX
   5
-54A7
+54A8
 330
 17
 100
@@ -309475,43 +309489,17 @@ AcDbFaceRecord
  70
 128
  71
-38
+29
  72
-35
+28
  73
-37
-  0
-VERTEX
-  5
-54AC
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-37
- 72
-36
- 73
-32
+24
  74
-31
+23
   0
 VERTEX
   5
-54B1
+54AD
 330
 17
 100
@@ -309529,17 +309517,17 @@ AcDbFaceRecord
  70
 128
  71
-36
+28
  72
-35
+27
  73
-33
+25
  74
-32
+24
   0
 VERTEX
   5
-54B6
+54B2
 330
 17
 100
@@ -309557,13 +309545,41 @@ AcDbFaceRecord
  70
 128
  71
-35
+27
  72
-38
+30
  73
-34
+26
  74
-33
+25
+  0
+VERTEX
+  5
+54B7
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+30
+ 72
+29
+ 73
+23
+ 74
+26
   0
 VERTEX
   5
@@ -309585,13 +309601,11 @@ AcDbFaceRecord
  70
 128
  71
-38
- 72
-37
- 73
 31
- 74
-34
+ 72
+32
+ 73
+33
   0
 VERTEX
   5
@@ -309613,11 +309627,11 @@ AcDbFaceRecord
  70
 128
  71
-39
+31
  72
-40
+33
  73
-41
+34
   0
 VERTEX
   5
@@ -309639,11 +309653,11 @@ AcDbFaceRecord
  70
 128
  71
-39
+35
  72
-41
+36
  73
-42
+37
   0
 VERTEX
   5
@@ -309665,15 +309679,15 @@ AcDbFaceRecord
  70
 128
  71
-43
+38
  72
-44
+35
  73
-45
+37
   0
 VERTEX
   5
-54CB
+54CC
 330
 17
 100
@@ -309691,43 +309705,17 @@ AcDbFaceRecord
  70
 128
  71
-46
+37
  72
-43
+36
  73
-45
-  0
-VERTEX
-  5
-54D0
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-45
- 72
-44
- 73
-40
+32
  74
-39
+31
   0
 VERTEX
   5
-54D5
+54D1
 330
 17
 100
@@ -309745,17 +309733,17 @@ AcDbFaceRecord
  70
 128
  71
-44
+36
  72
-43
+35
  73
-41
+33
  74
-40
+32
   0
 VERTEX
   5
-54DA
+54D6
 330
 17
 100
@@ -309773,13 +309761,41 @@ AcDbFaceRecord
  70
 128
  71
-43
+35
  72
-46
+38
  73
-42
+34
  74
-41
+33
+  0
+VERTEX
+  5
+54DB
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+38
+ 72
+37
+ 73
+31
+ 74
+34
   0
 VERTEX
   5
@@ -309801,13 +309817,11 @@ AcDbFaceRecord
  70
 128
  71
-46
- 72
-45
- 73
 39
- 74
-42
+ 72
+40
+ 73
+41
   0
 VERTEX
   5
@@ -309829,11 +309843,11 @@ AcDbFaceRecord
  70
 128
  71
-47
+39
  72
-48
+41
  73
-49
+42
   0
 VERTEX
   5
@@ -309855,11 +309869,11 @@ AcDbFaceRecord
  70
 128
  71
-47
+43
  72
-49
+44
  73
-50
+45
   0
 VERTEX
   5
@@ -309881,15 +309895,15 @@ AcDbFaceRecord
  70
 128
  71
-51
+46
  72
-52
+43
  73
-53
+45
   0
 VERTEX
   5
-54EF
+54F0
 330
 17
 100
@@ -309907,43 +309921,17 @@ AcDbFaceRecord
  70
 128
  71
-54
+45
  72
-51
+44
  73
-53
-  0
-VERTEX
-  5
-54F4
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-53
- 72
-52
- 73
-48
+40
  74
-47
+39
   0
 VERTEX
   5
-54F9
+54F5
 330
 17
 100
@@ -309961,17 +309949,17 @@ AcDbFaceRecord
  70
 128
  71
-52
+44
  72
-51
+43
  73
-49
+41
  74
-48
+40
   0
 VERTEX
   5
-54FE
+54FA
 330
 17
 100
@@ -309989,13 +309977,41 @@ AcDbFaceRecord
  70
 128
  71
-51
+43
  72
-54
+46
  73
-50
+42
  74
-49
+41
+  0
+VERTEX
+  5
+54FF
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+46
+ 72
+45
+ 73
+39
+ 74
+42
   0
 VERTEX
   5
@@ -310017,13 +310033,11 @@ AcDbFaceRecord
  70
 128
  71
-54
- 72
-53
- 73
 47
- 74
-50
+ 72
+48
+ 73
+49
   0
 VERTEX
   5
@@ -310045,11 +310059,11 @@ AcDbFaceRecord
  70
 128
  71
-55
+47
  72
-56
+49
  73
-57
+50
   0
 VERTEX
   5
@@ -310071,11 +310085,11 @@ AcDbFaceRecord
  70
 128
  71
-55
+51
  72
-57
+52
  73
-58
+53
   0
 VERTEX
   5
@@ -310097,15 +310111,15 @@ AcDbFaceRecord
  70
 128
  71
-59
+54
  72
-60
+51
  73
-61
+53
   0
 VERTEX
   5
-5513
+5514
 330
 17
 100
@@ -310123,43 +310137,17 @@ AcDbFaceRecord
  70
 128
  71
-62
+53
  72
-59
+52
  73
-61
-  0
-VERTEX
-  5
-5518
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-61
- 72
-60
- 73
-56
+48
  74
-55
+47
   0
 VERTEX
   5
-551D
+5519
 330
 17
 100
@@ -310177,17 +310165,17 @@ AcDbFaceRecord
  70
 128
  71
-60
+52
  72
-59
+51
  73
-57
+49
  74
-56
+48
   0
 VERTEX
   5
-5522
+551E
 330
 17
 100
@@ -310205,13 +310193,41 @@ AcDbFaceRecord
  70
 128
  71
-59
+51
  72
-62
+54
  73
-58
+50
  74
-57
+49
+  0
+VERTEX
+  5
+5523
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+54
+ 72
+53
+ 73
+47
+ 74
+50
   0
 VERTEX
   5
@@ -310233,6 +310249,194 @@ AcDbFaceRecord
  70
 128
  71
+55
+ 72
+56
+ 73
+57
+  0
+VERTEX
+  5
+552B
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+55
+ 72
+57
+ 73
+58
+  0
+VERTEX
+  5
+552F
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+59
+ 72
+60
+ 73
+61
+  0
+VERTEX
+  5
+5533
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+62
+ 72
+59
+ 73
+61
+  0
+VERTEX
+  5
+5538
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+61
+ 72
+60
+ 73
+56
+ 74
+55
+  0
+VERTEX
+  5
+553D
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+60
+ 72
+59
+ 73
+57
+ 74
+56
+  0
+VERTEX
+  5
+5542
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+59
+ 72
+62
+ 73
+58
+ 74
+57
+  0
+VERTEX
+  5
+5547
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
 62
  72
 61
@@ -310243,7 +310447,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-552C
+554C
 330
 17
 100
@@ -310271,7 +310475,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5531
+5551
 330
 17
 100
@@ -310299,7 +310503,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5536
+5556
 330
 17
 100
@@ -310327,7 +310531,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-553B
+555B
 330
 17
 100
@@ -310355,7 +310559,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5540
+5560
 330
 17
 100
@@ -310383,7 +310587,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5545
+5565
 330
 17
 100
@@ -310408,180 +310612,12 @@ AcDbFaceRecord
 67
  74
 70
-  0
-VERTEX
-  5
-554A
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-71
- 72
-72
- 73
-73
- 74
-74
-  0
-VERTEX
-  5
-554F
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-75
- 72
-76
- 73
-77
- 74
-78
-  0
-VERTEX
-  5
-5554
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-71
- 72
-74
- 73
-76
- 74
-75
-  0
-VERTEX
-  5
-5559
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-74
- 72
-73
- 73
-77
- 74
-76
-  0
-VERTEX
-  5
-555E
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-73
- 72
-72
- 73
-78
- 74
-77
-  0
-VERTEX
-  5
-5563
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-72
- 72
-71
- 73
-75
- 74
-78
   0
 SEQEND
   5
-5407
+5427
 330
-5406
+5426
 100
 AcDbEntity
   8
@@ -310589,7 +310625,7 @@ STRUCTURE-APPROVED-OR-MEASURED
   0
 POLYLINE
   5
-5564
+5566
 330
 17
 100
@@ -310615,7 +310651,7 @@ AcDbPolyFaceMesh
   0
 VERTEX
   5
-5566
+5568
 330
 17
 100
@@ -310630,50 +310666,6 @@ AcDbPolyFaceMeshVertex
 5.48
  20
 -12.12
- 30
-114.5
- 70
-192
-  0
-VERTEX
-  5
-5567
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-5.48
- 20
--11.8
- 30
-114.5
- 70
-192
-  0
-VERTEX
-  5
-5568
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-5.58
- 20
--11.8
  30
 114.5
  70
@@ -310693,9 +310685,31 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
+5.48
+ 20
+-11.8
+ 30
+114.5
+ 70
+192
+  0
+VERTEX
+  5
+556A
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
 5.58
  20
--12.12
+-11.8
  30
 114.5
  70
@@ -310715,33 +310729,11 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-5.48
- 20
--12.12
- 30
-120.692
- 70
-192
-  0
-VERTEX
-  5
-556C
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
 5.58
  20
 -12.12
  30
-120.692
+114.5
  70
 192
   0
@@ -310759,9 +310751,9 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-5.58
+5.48
  20
--11.8
+-12.12
  30
 120.692
  70
@@ -310781,7 +310773,29 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-5.48
+5.58
+ 20
+-12.12
+ 30
+120.692
+ 70
+192
+  0
+VERTEX
+  5
+556F
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+5.58
  20
 -11.8
  30
@@ -310791,7 +310805,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-5584
+5570
 330
 17
 100
@@ -310803,33 +310817,11 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-6.697
- 20
--12.12
- 30
-114.5
- 70
-192
-  0
-VERTEX
-  5
-5585
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-6.697
+5.48
  20
 -11.8
  30
-114.5
+120.692
  70
 192
   0
@@ -310847,9 +310839,9 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-6.797
+6.697
  20
--11.8
+-12.12
  30
 114.5
  70
@@ -310869,9 +310861,31 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
+6.697
+ 20
+-11.8
+ 30
+114.5
+ 70
+192
+  0
+VERTEX
+  5
+5588
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
 6.797
  20
--12.12
+-11.8
  30
 114.5
  70
@@ -310891,33 +310905,11 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-6.697
- 20
--12.12
- 30
-120.343
- 70
-192
-  0
-VERTEX
-  5
-558A
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
 6.797
  20
 -12.12
  30
-120.343
+114.5
  70
 192
   0
@@ -310935,9 +310927,9 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-6.797
+6.697
  20
--11.8
+-12.12
  30
 120.343
  70
@@ -310957,7 +310949,29 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-6.697
+6.797
+ 20
+-12.12
+ 30
+120.343
+ 70
+192
+  0
+VERTEX
+  5
+558D
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+6.797
  20
 -11.8
  30
@@ -310967,7 +310981,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-55A2
+558E
 330
 17
 100
@@ -310979,33 +310993,11 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-7.963
- 20
--12.12
- 30
-114.5
- 70
-192
-  0
-VERTEX
-  5
-55A3
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-7.963
+6.697
  20
 -11.8
  30
-114.5
+120.343
  70
 192
   0
@@ -311023,9 +311015,9 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-8.063
+7.963
  20
--11.8
+-12.12
  30
 114.5
  70
@@ -311045,9 +311037,31 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
+7.963
+ 20
+-11.8
+ 30
+114.5
+ 70
+192
+  0
+VERTEX
+  5
+55A6
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
 8.063
  20
--12.12
+-11.8
  30
 114.5
  70
@@ -311067,33 +311081,11 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-7.963
- 20
--12.12
- 30
-119.98
- 70
-192
-  0
-VERTEX
-  5
-55A8
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
 8.063
  20
 -12.12
  30
-119.98
+114.5
  70
 192
   0
@@ -311111,9 +311103,9 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-8.063
+7.963
  20
--11.8
+-12.12
  30
 119.98
  70
@@ -311133,7 +311125,29 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-7.963
+8.063
+ 20
+-12.12
+ 30
+119.98
+ 70
+192
+  0
+VERTEX
+  5
+55AB
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+8.063
  20
 -11.8
  30
@@ -311143,7 +311157,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-55C0
+55AC
 330
 17
 100
@@ -311155,33 +311169,11 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-9.18
- 20
--12.12
- 30
-114.5
- 70
-192
-  0
-VERTEX
-  5
-55C1
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-9.18
+7.963
  20
 -11.8
  30
-114.5
+119.98
  70
 192
   0
@@ -311199,9 +311191,9 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-9.28
+9.18
  20
--11.8
+-12.12
  30
 114.5
  70
@@ -311221,9 +311213,31 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
+9.18
+ 20
+-11.8
+ 30
+114.5
+ 70
+192
+  0
+VERTEX
+  5
+55C4
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
 9.28
  20
--12.12
+-11.8
  30
 114.5
  70
@@ -311243,33 +311257,11 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-9.18
- 20
--12.12
- 30
-119.631
- 70
-192
-  0
-VERTEX
-  5
-55C6
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
 9.28
  20
 -12.12
  30
-119.631
+114.5
  70
 192
   0
@@ -311287,9 +311279,9 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-9.28
+9.18
  20
--11.8
+-12.12
  30
 119.631
  70
@@ -311309,7 +311301,29 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-9.18
+9.28
+ 20
+-12.12
+ 30
+119.631
+ 70
+192
+  0
+VERTEX
+  5
+55C9
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+9.28
  20
 -11.8
  30
@@ -311319,7 +311333,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-55DE
+55CA
 330
 17
 100
@@ -311331,33 +311345,11 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-5.48
+9.18
  20
--12.1
+-11.8
  30
-116.66
- 70
-192
-  0
-VERTEX
-  5
-55DF
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-5.48
- 20
--11.82
- 30
-116.66
+119.631
  70
 192
   0
@@ -311375,9 +311367,9 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-9.28
+5.48
  20
--11.82
+-12.1
  30
 116.66
  70
@@ -311397,9 +311389,31 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
+5.48
+ 20
+-11.82
+ 30
+116.66
+ 70
+192
+  0
+VERTEX
+  5
+55E2
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
 9.28
  20
--12.1
+-11.82
  30
 116.66
  70
@@ -311419,33 +311433,11 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-5.48
- 20
--12.1
- 30
-116.84
- 70
-192
-  0
-VERTEX
-  5
-55E4
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
 9.28
  20
 -12.1
  30
-116.84
+116.66
  70
 192
   0
@@ -311463,9 +311455,9 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-9.28
+5.48
  20
--11.82
+-12.1
  30
 116.84
  70
@@ -311485,713 +311477,13 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-5.48
+9.28
  20
--11.82
+-12.1
  30
 116.84
  70
 192
-  0
-VERTEX
-  5
-556A
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-1
- 72
-2
- 73
-3
- 74
-4
-  0
-VERTEX
-  5
-556F
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-5
- 72
-6
- 73
-7
- 74
-8
-  0
-VERTEX
-  5
-5574
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-1
- 72
-4
- 73
-6
- 74
-5
-  0
-VERTEX
-  5
-5579
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-4
- 72
-3
- 73
-7
- 74
-6
-  0
-VERTEX
-  5
-557E
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-3
- 72
-2
- 73
-8
- 74
-7
-  0
-VERTEX
-  5
-5583
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-2
- 72
-1
- 73
-5
- 74
-8
-  0
-VERTEX
-  5
-5588
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-9
- 72
-10
- 73
-11
- 74
-12
-  0
-VERTEX
-  5
-558D
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-13
- 72
-14
- 73
-15
- 74
-16
-  0
-VERTEX
-  5
-5592
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-9
- 72
-12
- 73
-14
- 74
-13
-  0
-VERTEX
-  5
-5597
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-12
- 72
-11
- 73
-15
- 74
-14
-  0
-VERTEX
-  5
-559C
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-11
- 72
-10
- 73
-16
- 74
-15
-  0
-VERTEX
-  5
-55A1
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-10
- 72
-9
- 73
-13
- 74
-16
-  0
-VERTEX
-  5
-55A6
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-17
- 72
-18
- 73
-19
- 74
-20
-  0
-VERTEX
-  5
-55AB
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-21
- 72
-22
- 73
-23
- 74
-24
-  0
-VERTEX
-  5
-55B0
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-17
- 72
-20
- 73
-22
- 74
-21
-  0
-VERTEX
-  5
-55B5
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-20
- 72
-19
- 73
-23
- 74
-22
-  0
-VERTEX
-  5
-55BA
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-19
- 72
-18
- 73
-24
- 74
-23
-  0
-VERTEX
-  5
-55BF
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-18
- 72
-17
- 73
-21
- 74
-24
-  0
-VERTEX
-  5
-55C4
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-25
- 72
-26
- 73
-27
- 74
-28
-  0
-VERTEX
-  5
-55C9
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-29
- 72
-30
- 73
-31
- 74
-32
-  0
-VERTEX
-  5
-55CE
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-25
- 72
-28
- 73
-30
- 74
-29
-  0
-VERTEX
-  5
-55D3
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-28
- 72
-27
- 73
-31
- 74
-30
-  0
-VERTEX
-  5
-55D8
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-27
- 72
-26
- 73
-32
- 74
-31
-  0
-VERTEX
-  5
-55DD
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-26
- 72
-25
- 73
-29
- 74
-32
-  0
-VERTEX
-  5
-55E2
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbFaceRecord
- 10
-0.0
- 20
-0.0
- 30
-0.0
- 70
-128
- 71
-33
- 72
-34
- 73
-35
- 74
-36
   0
 VERTEX
   5
@@ -312203,6 +311495,750 @@ AcDbEntity
   8
 STRUCTURE-PROPOSAL
 100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+9.28
+ 20
+-11.82
+ 30
+116.84
+ 70
+192
+  0
+VERTEX
+  5
+55E8
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+5.48
+ 20
+-11.82
+ 30
+116.84
+ 70
+192
+  0
+VERTEX
+  5
+556C
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+1
+ 72
+2
+ 73
+3
+ 74
+4
+  0
+VERTEX
+  5
+5571
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+5
+ 72
+6
+ 73
+7
+ 74
+8
+  0
+VERTEX
+  5
+5576
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+1
+ 72
+4
+ 73
+6
+ 74
+5
+  0
+VERTEX
+  5
+557B
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+4
+ 72
+3
+ 73
+7
+ 74
+6
+  0
+VERTEX
+  5
+5580
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+3
+ 72
+2
+ 73
+8
+ 74
+7
+  0
+VERTEX
+  5
+5585
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+2
+ 72
+1
+ 73
+5
+ 74
+8
+  0
+VERTEX
+  5
+558A
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+9
+ 72
+10
+ 73
+11
+ 74
+12
+  0
+VERTEX
+  5
+558F
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+13
+ 72
+14
+ 73
+15
+ 74
+16
+  0
+VERTEX
+  5
+5594
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+9
+ 72
+12
+ 73
+14
+ 74
+13
+  0
+VERTEX
+  5
+5599
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+12
+ 72
+11
+ 73
+15
+ 74
+14
+  0
+VERTEX
+  5
+559E
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+11
+ 72
+10
+ 73
+16
+ 74
+15
+  0
+VERTEX
+  5
+55A3
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+10
+ 72
+9
+ 73
+13
+ 74
+16
+  0
+VERTEX
+  5
+55A8
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+17
+ 72
+18
+ 73
+19
+ 74
+20
+  0
+VERTEX
+  5
+55AD
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+21
+ 72
+22
+ 73
+23
+ 74
+24
+  0
+VERTEX
+  5
+55B2
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+17
+ 72
+20
+ 73
+22
+ 74
+21
+  0
+VERTEX
+  5
+55B7
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+20
+ 72
+19
+ 73
+23
+ 74
+22
+  0
+VERTEX
+  5
+55BC
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+19
+ 72
+18
+ 73
+24
+ 74
+23
+  0
+VERTEX
+  5
+55C1
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+18
+ 72
+17
+ 73
+21
+ 74
+24
+  0
+VERTEX
+  5
+55C6
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+25
+ 72
+26
+ 73
+27
+ 74
+28
+  0
+VERTEX
+  5
+55CB
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+29
+ 72
+30
+ 73
+31
+ 74
+32
+  0
+VERTEX
+  5
+55D0
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+25
+ 72
+28
+ 73
+30
+ 74
+29
+  0
+VERTEX
+  5
+55D5
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+28
+ 72
+27
+ 73
+31
+ 74
+30
+  0
+VERTEX
+  5
+55DA
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+27
+ 72
+26
+ 73
+32
+ 74
+31
+  0
+VERTEX
+  5
+55DF
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+26
+ 72
+25
+ 73
+29
+ 74
+32
+  0
+VERTEX
+  5
+55E4
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbFaceRecord
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 70
+128
+ 71
+33
+ 72
+34
+ 73
+35
+ 74
+36
+  0
+VERTEX
+  5
+55E9
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
 AcDbFaceRecord
  10
 0.0
@@ -312223,7 +312259,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-55EC
+55EE
 330
 17
 100
@@ -312251,7 +312287,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-55F1
+55F3
 330
 17
 100
@@ -312279,7 +312315,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-55F6
+55F8
 330
 17
 100
@@ -312307,7 +312343,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-55FB
+55FD
 330
 17
 100
@@ -312335,9 +312371,9 @@ AcDbFaceRecord
   0
 SEQEND
   5
-5565
+5567
 330
-5564
+5566
 100
 AcDbEntity
   8
@@ -312345,7 +312381,7 @@ STRUCTURE-PROPOSAL
   0
 POLYLINE
   5
-55FC
+55FE
 330
 17
 100
@@ -312371,7 +312407,7 @@ AcDbPolyFaceMesh
   0
 VERTEX
   5
-55FE
+5600
 330
 17
 100
@@ -312393,7 +312429,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-55FF
+5601
 330
 17
 100
@@ -312415,7 +312451,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-5600
+5602
 330
 17
 100
@@ -312437,7 +312473,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-5604
+5606
 330
 17
 100
@@ -312452,28 +312488,6 @@ AcDbPolyFaceMeshVertex
 10.07
  20
 -3.1
- 30
-120.1
- 70
-192
-  0
-VERTEX
-  5
-5608
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-6.78
- 20
--3.47
  30
 120.1
  70
@@ -312493,6 +312507,28 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
+6.78
+ 20
+-3.47
+ 30
+120.1
+ 70
+192
+  0
+VERTEX
+  5
+560C
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
 10.07
  20
 -3.47
@@ -312503,7 +312539,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-560E
+5610
 330
 17
 100
@@ -312525,7 +312561,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-560F
+5611
 330
 17
 100
@@ -312540,28 +312576,6 @@ AcDbPolyFaceMeshVertex
 13.48
  20
 3.0
- 30
-119.85
- 70
-192
-  0
-VERTEX
-  5
-5610
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-APPROVED-OR-MEASURED
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-13.48
- 20
--3.1
  30
 119.85
  70
@@ -312581,6 +312595,28 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
+13.48
+ 20
+-3.1
+ 30
+119.85
+ 70
+192
+  0
+VERTEX
+  5
+5614
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-APPROVED-OR-MEASURED
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
 10.07
  20
 -3.1
@@ -312591,7 +312627,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-5616
+5618
 330
 17
 100
@@ -312613,7 +312649,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-561C
+561E
 330
 17
 100
@@ -312635,7 +312671,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-5601
+5603
 330
 17
 100
@@ -312661,7 +312697,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5605
+5607
 330
 17
 100
@@ -312687,7 +312723,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5609
+560B
 330
 17
 100
@@ -312713,7 +312749,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-560D
+560F
 330
 17
 100
@@ -312739,7 +312775,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5611
+5613
 330
 17
 100
@@ -312765,7 +312801,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5615
+5617
 330
 17
 100
@@ -312791,7 +312827,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5619
+561B
 330
 17
 100
@@ -312817,7 +312853,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-561D
+561F
 330
 17
 100
@@ -312843,7 +312879,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5622
+5624
 330
 17
 100
@@ -312871,7 +312907,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5627
+5629
 330
 17
 100
@@ -312899,7 +312935,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-562C
+562E
 330
 17
 100
@@ -312927,7 +312963,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5631
+5633
 330
 17
 100
@@ -312955,7 +312991,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5636
+5638
 330
 17
 100
@@ -312983,7 +313019,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-563B
+563D
 330
 17
 100
@@ -313011,9 +313047,9 @@ AcDbFaceRecord
   0
 SEQEND
   5
-55FD
+55FF
 330
-55FC
+55FE
 100
 AcDbEntity
   8
@@ -313021,7 +313057,7 @@ STRUCTURE-APPROVED-OR-MEASURED
   0
 POLYLINE
   5
-563C
+563E
 330
 17
 100
@@ -313047,7 +313083,7 @@ AcDbPolyFaceMesh
   0
 VERTEX
   5
-563E
+5640
 330
 17
 100
@@ -313064,50 +313100,6 @@ AcDbPolyFaceMeshVertex
 -13.3
  30
 120.349
- 70
-192
-  0
-VERTEX
-  5
-563F
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-0.8
- 20
--13.3
- 30
-120.349
- 70
-192
-  0
-VERTEX
-  5
-5640
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-0.8
- 20
--13.3
- 30
-120.669
  70
 192
   0
@@ -313125,7 +313117,29 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-1.11
+0.8
+ 20
+-13.3
+ 30
+120.349
+ 70
+192
+  0
+VERTEX
+  5
+5642
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+0.8
  20
 -13.3
  30
@@ -313149,6 +313163,28 @@ AcDbPolyFaceMeshVertex
  10
 1.11
  20
+-13.3
+ 30
+120.669
+ 70
+192
+  0
+VERTEX
+  5
+5645
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+1.11
+ 20
 -8.9
  30
 120.669
@@ -313157,7 +313193,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-5644
+5646
 330
 17
 100
@@ -313179,7 +313215,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-5645
+5647
 330
 17
 100
@@ -313201,7 +313237,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-5646
+5648
 330
 17
 100
@@ -313223,7 +313259,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-565C
+565E
 330
 17
 100
@@ -313240,50 +313276,6 @@ AcDbPolyFaceMeshVertex
 -9.1
  30
 120.113
- 70
-192
-  0
-VERTEX
-  5
-565D
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
--0.02
- 20
--9.1
- 30
-120.113
- 70
-192
-  0
-VERTEX
-  5
-565E
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
--0.02
- 20
--9.1
- 30
-120.433
  70
 192
   0
@@ -313301,7 +313293,29 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-0.29
+-0.02
+ 20
+-9.1
+ 30
+120.113
+ 70
+192
+  0
+VERTEX
+  5
+5660
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+-0.02
  20
 -9.1
  30
@@ -313325,6 +313339,28 @@ AcDbPolyFaceMeshVertex
  10
 0.29
  20
+-9.1
+ 30
+120.433
+ 70
+192
+  0
+VERTEX
+  5
+5663
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+0.29
+ 20
 -6.05
  30
 120.433
@@ -313333,7 +313369,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-5662
+5664
 330
 17
 100
@@ -313355,7 +313391,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-5663
+5665
 330
 17
 100
@@ -313377,7 +313413,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-5664
+5666
 330
 17
 100
@@ -313399,7 +313435,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-567A
+567C
 330
 17
 100
@@ -313416,50 +313452,6 @@ AcDbPolyFaceMeshVertex
 -6.34
  30
 120.081
- 70
-192
-  0
-VERTEX
-  5
-567B
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-0.044
- 20
--6.03
- 30
-120.081
- 70
-192
-  0
-VERTEX
-  5
-567C
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
--0.044
- 20
--6.03
- 30
-120.389
  70
 192
   0
@@ -313477,9 +313469,31 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
+0.044
+ 20
+-6.03
+ 30
+120.081
+ 70
+192
+  0
+VERTEX
+  5
+567E
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
 -0.044
  20
--6.34
+-6.03
  30
 120.389
  70
@@ -313499,33 +313513,11 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-3.336
+-0.044
  20
 -6.34
  30
-121.358
- 70
-192
-  0
-VERTEX
-  5
-5680
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.336
- 20
--6.03
- 30
-121.358
+120.389
  70
 192
   0
@@ -313543,6 +313535,50 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
+3.336
+ 20
+-6.34
+ 30
+121.358
+ 70
+192
+  0
+VERTEX
+  5
+5682
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.336
+ 20
+-6.03
+ 30
+121.358
+ 70
+192
+  0
+VERTEX
+  5
+5683
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
 3.424
  20
 -6.03
@@ -313553,7 +313589,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-5682
+5684
 330
 17
 100
@@ -313575,7 +313611,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-5698
+569A
 330
 17
 100
@@ -313592,50 +313628,6 @@ AcDbPolyFaceMeshVertex
 -6.6
  30
 122.822
- 70
-192
-  0
-VERTEX
-  5
-5699
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.355
- 20
--6.6
- 30
-122.822
- 70
-192
-  0
-VERTEX
-  5
-569A
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.355
- 20
--6.6
- 30
-123.142
  70
 192
   0
@@ -313653,7 +313645,29 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-3.665
+3.355
+ 20
+-6.6
+ 30
+122.822
+ 70
+192
+  0
+VERTEX
+  5
+569C
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.355
  20
 -6.6
  30
@@ -313677,6 +313691,28 @@ AcDbPolyFaceMeshVertex
  10
 3.665
  20
+-6.6
+ 30
+123.142
+ 70
+192
+  0
+VERTEX
+  5
+569F
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+3.665
+ 20
 -3.5
  30
 123.142
@@ -313685,7 +313721,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-569E
+56A0
 330
 17
 100
@@ -313707,7 +313743,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-569F
+56A1
 330
 17
 100
@@ -313729,7 +313765,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-56A0
+56A2
 330
 17
 100
@@ -313751,7 +313787,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-56B6
+56B8
 330
 17
 100
@@ -313768,50 +313804,6 @@ AcDbPolyFaceMeshVertex
 -3.765
  30
 122.86
- 70
-192
-  0
-VERTEX
-  5
-56B7
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.356
- 20
--3.455
- 30
-122.86
- 70
-192
-  0
-VERTEX
-  5
-56B8
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.444
- 20
--3.455
- 30
-123.167
  70
 192
   0
@@ -313829,9 +313821,31 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
+3.356
+ 20
+-3.455
+ 30
+122.86
+ 70
+192
+  0
+VERTEX
+  5
+56BA
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
 3.444
  20
--3.765
+-3.455
  30
 123.167
  70
@@ -313851,33 +313865,11 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-10.344
+3.444
  20
 -3.765
  30
-121.189
- 70
-192
-  0
-VERTEX
-  5
-56BC
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-10.344
- 20
--3.455
- 30
-121.189
+123.167
  70
 192
   0
@@ -313895,6 +313887,50 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
+10.344
+ 20
+-3.765
+ 30
+121.189
+ 70
+192
+  0
+VERTEX
+  5
+56BE
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+10.344
+ 20
+-3.455
+ 30
+121.189
+ 70
+192
+  0
+VERTEX
+  5
+56BF
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
 10.256
  20
 -3.455
@@ -313905,7 +313941,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-56BE
+56C0
 330
 17
 100
@@ -313927,7 +313963,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-56D4
+56D6
 330
 17
 100
@@ -313944,50 +313980,6 @@ AcDbPolyFaceMeshVertex
 -3.395
  30
 120.91
- 70
-192
-  0
-VERTEX
-  5
-56D5
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-10.156
- 20
--3.085
- 30
-120.91
- 70
-192
-  0
-VERTEX
-  5
-56D6
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-10.244
- 20
--3.085
- 30
-121.218
  70
 192
   0
@@ -314005,9 +313997,31 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
+10.156
+ 20
+-3.085
+ 30
+120.91
+ 70
+192
+  0
+VERTEX
+  5
+56D8
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
 10.244
  20
--3.395
+-3.085
  30
 121.218
  70
@@ -314027,33 +314041,11 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-16.314
+10.244
  20
 -3.395
  30
-119.477
- 70
-192
-  0
-VERTEX
-  5
-56DA
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-16.314
- 20
--3.085
- 30
-119.477
+121.218
  70
 192
   0
@@ -314071,6 +314063,50 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
+16.314
+ 20
+-3.395
+ 30
+119.477
+ 70
+192
+  0
+VERTEX
+  5
+56DC
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+16.314
+ 20
+-3.085
+ 30
+119.477
+ 70
+192
+  0
+VERTEX
+  5
+56DD
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
 16.226
  20
 -3.085
@@ -314081,7 +314117,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-56DC
+56DE
 330
 17
 100
@@ -314103,7 +314139,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-56F2
+56F4
 330
 17
 100
@@ -314120,50 +314156,6 @@ AcDbPolyFaceMeshVertex
 -6.82
  30
 122.86
- 70
-192
-  0
-VERTEX
-  5
-56F3
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.356
- 20
--6.51
- 30
-122.86
- 70
-192
-  0
-VERTEX
-  5
-56F4
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-3.444
- 20
--6.51
- 30
-123.167
  70
 192
   0
@@ -314181,9 +314173,31 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
+3.356
+ 20
+-6.51
+ 30
+122.86
+ 70
+192
+  0
+VERTEX
+  5
+56F6
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
 3.444
  20
--6.82
+-6.51
  30
 123.167
  70
@@ -314203,33 +314217,11 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-15.044
+3.444
  20
 -6.82
  30
-119.841
- 70
-192
-  0
-VERTEX
-  5
-56F8
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-15.044
- 20
--6.51
- 30
-119.841
+123.167
  70
 192
   0
@@ -314247,6 +314239,50 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
+15.044
+ 20
+-6.82
+ 30
+119.841
+ 70
+192
+  0
+VERTEX
+  5
+56FA
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+15.044
+ 20
+-6.51
+ 30
+119.841
+ 70
+192
+  0
+VERTEX
+  5
+56FB
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
 14.956
  20
 -6.51
@@ -314257,7 +314293,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-56FA
+56FC
 330
 17
 100
@@ -314279,7 +314315,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-5710
+5712
 330
 17
 100
@@ -314296,50 +314332,6 @@ AcDbPolyFaceMeshVertex
 -6.6
  30
 121.046
- 70
-192
-  0
-VERTEX
-  5
-5711
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-9.55
- 20
--6.6
- 30
-121.046
- 70
-192
-  0
-VERTEX
-  5
-5712
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-9.55
- 20
--6.6
- 30
-121.366
  70
 192
   0
@@ -314357,7 +314349,29 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-9.86
+9.55
+ 20
+-6.6
+ 30
+121.046
+ 70
+192
+  0
+VERTEX
+  5
+5714
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+9.55
  20
 -6.6
  30
@@ -314381,6 +314395,28 @@ AcDbPolyFaceMeshVertex
  10
 9.86
  20
+-6.6
+ 30
+121.366
+ 70
+192
+  0
+VERTEX
+  5
+5717
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+9.86
+ 20
 -3.7
  30
 121.366
@@ -314389,7 +314425,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-5716
+5718
 330
 17
 100
@@ -314411,7 +314447,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-5717
+5719
 330
 17
 100
@@ -314433,7 +314469,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-5718
+571A
 330
 17
 100
@@ -314455,7 +314491,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-572E
+5730
 330
 17
 100
@@ -314472,50 +314508,6 @@ AcDbPolyFaceMeshVertex
 -6.66
  30
 119.565
- 70
-192
-  0
-VERTEX
-  5
-572F
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-14.715
- 20
--6.66
- 30
-119.565
- 70
-192
-  0
-VERTEX
-  5
-5730
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-14.715
- 20
--6.66
- 30
-119.885
  70
 192
   0
@@ -314533,7 +314525,29 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-15.025
+14.715
+ 20
+-6.66
+ 30
+119.565
+ 70
+192
+  0
+VERTEX
+  5
+5732
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+14.715
  20
 -6.66
  30
@@ -314557,6 +314571,28 @@ AcDbPolyFaceMeshVertex
  10
 15.025
  20
+-6.66
+ 30
+119.885
+ 70
+192
+  0
+VERTEX
+  5
+5735
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+15.025
+ 20
 -3.3
  30
 119.885
@@ -314565,7 +314601,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-5734
+5736
 330
 17
 100
@@ -314587,7 +314623,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-5735
+5737
 330
 17
 100
@@ -314609,7 +314645,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-5736
+5738
 330
 17
 100
@@ -314631,7 +314667,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-574C
+574E
 330
 17
 100
@@ -314648,50 +314684,6 @@ AcDbPolyFaceMeshVertex
 -3.7
  30
 119.2
- 70
-192
-  0
-VERTEX
-  5
-574D
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-15.985
- 20
--3.7
- 30
-119.2
- 70
-192
-  0
-VERTEX
-  5
-574E
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-15.985
- 20
--3.7
- 30
-119.52
  70
 192
   0
@@ -314709,7 +314701,29 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-16.295
+15.985
+ 20
+-3.7
+ 30
+119.2
+ 70
+192
+  0
+VERTEX
+  5
+5750
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+15.985
  20
 -3.7
  30
@@ -314733,6 +314747,28 @@ AcDbPolyFaceMeshVertex
  10
 16.295
  20
+-3.7
+ 30
+119.52
+ 70
+192
+  0
+VERTEX
+  5
+5753
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+16.295
+ 20
 0.0
  30
 119.52
@@ -314741,7 +314777,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-5752
+5754
 330
 17
 100
@@ -314763,7 +314799,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-5753
+5755
 330
 17
 100
@@ -314785,7 +314821,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-5754
+5756
 330
 17
 100
@@ -314807,7 +314843,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-576A
+576C
 330
 17
 100
@@ -314824,50 +314860,6 @@ AcDbPolyFaceMeshVertex
 -0.285
  30
 119.889
- 70
-192
-  0
-VERTEX
-  5
-576B
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-13.716
- 20
-0.025
- 30
-119.889
- 70
-192
-  0
-VERTEX
-  5
-576C
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-13.804
- 20
-0.025
- 30
-120.197
  70
 192
   0
@@ -314885,9 +314877,31 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
+13.716
+ 20
+0.025
+ 30
+119.889
+ 70
+192
+  0
+VERTEX
+  5
+576E
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
 13.804
  20
--0.285
+0.025
  30
 120.197
  70
@@ -314907,33 +314921,11 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-16.314
+13.804
  20
 -0.285
  30
-119.477
- 70
-192
-  0
-VERTEX
-  5
-5770
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-16.314
- 20
-0.025
- 30
-119.477
+120.197
  70
 192
   0
@@ -314951,6 +314943,50 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
+16.314
+ 20
+-0.285
+ 30
+119.477
+ 70
+192
+  0
+VERTEX
+  5
+5772
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+16.314
+ 20
+0.025
+ 30
+119.477
+ 70
+192
+  0
+VERTEX
+  5
+5773
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
 16.226
  20
 0.025
@@ -314961,7 +314997,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-5772
+5774
 330
 17
 100
@@ -314983,7 +315019,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-5788
+578A
 330
 17
 100
@@ -315000,50 +315036,6 @@ AcDbPolyFaceMeshVertex
 -12.0
  30
 119.404
- 70
-192
-  0
-VERTEX
-  5
-5789
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-9.71
- 20
--12.0
- 30
-119.404
- 70
-192
-  0
-VERTEX
-  5
-578A
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-9.71
- 20
--12.0
- 30
-119.724
  70
 192
   0
@@ -315061,7 +315053,29 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-10.02
+9.71
+ 20
+-12.0
+ 30
+119.404
+ 70
+192
+  0
+VERTEX
+  5
+578C
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+9.71
  20
 -12.0
  30
@@ -315085,6 +315099,28 @@ AcDbPolyFaceMeshVertex
  10
 10.02
  20
+-12.0
+ 30
+119.724
+ 70
+192
+  0
+VERTEX
+  5
+578F
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+10.02
+ 20
 -6.8
  30
 119.724
@@ -315093,7 +315129,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-578E
+5790
 330
 17
 100
@@ -315115,7 +315151,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-578F
+5791
 330
 17
 100
@@ -315137,7 +315173,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-5790
+5792
 330
 17
 100
@@ -315159,7 +315195,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-57A6
+57A8
 330
 17
 100
@@ -315176,50 +315212,6 @@ AcDbPolyFaceMeshVertex
 -12.195
  30
 120.673
- 70
-192
-  0
-VERTEX
-  5
-57A7
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-5.416
- 20
--11.885
- 30
-120.673
- 70
-192
-  0
-VERTEX
-  5
-57A8
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-5.504
- 20
--11.885
- 30
-120.981
  70
 192
   0
@@ -315237,9 +315229,31 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
+5.416
+ 20
+-11.885
+ 30
+120.673
+ 70
+192
+  0
+VERTEX
+  5
+57AA
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
 5.504
  20
--12.195
+-11.885
  30
 120.981
  70
@@ -315259,33 +315273,11 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
-10.024
+5.504
  20
 -12.195
  30
-119.685
- 70
-192
-  0
-VERTEX
-  5
-57AC
-330
-17
-100
-AcDbEntity
-  8
-STRUCTURE-PROPOSAL
-100
-AcDbVertex
-100
-AcDbPolyFaceMeshVertex
- 10
-10.024
- 20
--11.885
- 30
-119.685
+120.981
  70
 192
   0
@@ -315303,6 +315295,50 @@ AcDbVertex
 100
 AcDbPolyFaceMeshVertex
  10
+10.024
+ 20
+-12.195
+ 30
+119.685
+ 70
+192
+  0
+VERTEX
+  5
+57AE
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
+10.024
+ 20
+-11.885
+ 30
+119.685
+ 70
+192
+  0
+VERTEX
+  5
+57AF
+330
+17
+100
+AcDbEntity
+  8
+STRUCTURE-PROPOSAL
+100
+AcDbVertex
+100
+AcDbPolyFaceMeshVertex
+ 10
 9.936
  20
 -11.885
@@ -315313,7 +315349,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-57AE
+57B0
 330
 17
 100
@@ -315335,7 +315371,7 @@ AcDbPolyFaceMeshVertex
   0
 VERTEX
   5
-5642
+5644
 330
 17
 100
@@ -315363,7 +315399,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5647
+5649
 330
 17
 100
@@ -315391,7 +315427,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-564C
+564E
 330
 17
 100
@@ -315419,7 +315455,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5651
+5653
 330
 17
 100
@@ -315447,7 +315483,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5656
+5658
 330
 17
 100
@@ -315475,7 +315511,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-565B
+565D
 330
 17
 100
@@ -315503,7 +315539,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5660
+5662
 330
 17
 100
@@ -315531,7 +315567,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5665
+5667
 330
 17
 100
@@ -315559,7 +315595,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-566A
+566C
 330
 17
 100
@@ -315587,7 +315623,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-566F
+5671
 330
 17
 100
@@ -315615,7 +315651,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5674
+5676
 330
 17
 100
@@ -315643,7 +315679,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5679
+567B
 330
 17
 100
@@ -315671,7 +315707,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-567E
+5680
 330
 17
 100
@@ -315699,7 +315735,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5683
+5685
 330
 17
 100
@@ -315727,7 +315763,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5688
+568A
 330
 17
 100
@@ -315755,7 +315791,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-568D
+568F
 330
 17
 100
@@ -315783,7 +315819,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5692
+5694
 330
 17
 100
@@ -315811,7 +315847,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5697
+5699
 330
 17
 100
@@ -315839,7 +315875,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-569C
+569E
 330
 17
 100
@@ -315867,7 +315903,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-56A1
+56A3
 330
 17
 100
@@ -315895,7 +315931,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-56A6
+56A8
 330
 17
 100
@@ -315923,7 +315959,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-56AB
+56AD
 330
 17
 100
@@ -315951,7 +315987,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-56B0
+56B2
 330
 17
 100
@@ -315979,7 +316015,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-56B5
+56B7
 330
 17
 100
@@ -316007,7 +316043,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-56BA
+56BC
 330
 17
 100
@@ -316035,7 +316071,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-56BF
+56C1
 330
 17
 100
@@ -316063,7 +316099,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-56C4
+56C6
 330
 17
 100
@@ -316091,7 +316127,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-56C9
+56CB
 330
 17
 100
@@ -316119,7 +316155,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-56CE
+56D0
 330
 17
 100
@@ -316147,7 +316183,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-56D3
+56D5
 330
 17
 100
@@ -316175,7 +316211,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-56D8
+56DA
 330
 17
 100
@@ -316203,7 +316239,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-56DD
+56DF
 330
 17
 100
@@ -316231,7 +316267,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-56E2
+56E4
 330
 17
 100
@@ -316259,7 +316295,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-56E7
+56E9
 330
 17
 100
@@ -316287,7 +316323,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-56EC
+56EE
 330
 17
 100
@@ -316315,7 +316351,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-56F1
+56F3
 330
 17
 100
@@ -316343,7 +316379,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-56F6
+56F8
 330
 17
 100
@@ -316371,7 +316407,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-56FB
+56FD
 330
 17
 100
@@ -316399,7 +316435,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5700
+5702
 330
 17
 100
@@ -316427,7 +316463,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5705
+5707
 330
 17
 100
@@ -316455,7 +316491,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-570A
+570C
 330
 17
 100
@@ -316483,7 +316519,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-570F
+5711
 330
 17
 100
@@ -316511,7 +316547,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5714
+5716
 330
 17
 100
@@ -316539,7 +316575,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5719
+571B
 330
 17
 100
@@ -316567,7 +316603,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-571E
+5720
 330
 17
 100
@@ -316595,7 +316631,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5723
+5725
 330
 17
 100
@@ -316623,7 +316659,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5728
+572A
 330
 17
 100
@@ -316651,7 +316687,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-572D
+572F
 330
 17
 100
@@ -316679,7 +316715,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5732
+5734
 330
 17
 100
@@ -316707,7 +316743,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5737
+5739
 330
 17
 100
@@ -316735,7 +316771,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-573C
+573E
 330
 17
 100
@@ -316763,7 +316799,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5741
+5743
 330
 17
 100
@@ -316791,7 +316827,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5746
+5748
 330
 17
 100
@@ -316819,7 +316855,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-574B
+574D
 330
 17
 100
@@ -316847,7 +316883,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5750
+5752
 330
 17
 100
@@ -316875,7 +316911,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5755
+5757
 330
 17
 100
@@ -316903,7 +316939,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-575A
+575C
 330
 17
 100
@@ -316931,7 +316967,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-575F
+5761
 330
 17
 100
@@ -316959,7 +316995,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5764
+5766
 330
 17
 100
@@ -316987,7 +317023,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5769
+576B
 330
 17
 100
@@ -317015,7 +317051,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-576E
+5770
 330
 17
 100
@@ -317043,7 +317079,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5773
+5775
 330
 17
 100
@@ -317071,7 +317107,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5778
+577A
 330
 17
 100
@@ -317099,7 +317135,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-577D
+577F
 330
 17
 100
@@ -317127,7 +317163,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5782
+5784
 330
 17
 100
@@ -317155,7 +317191,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5787
+5789
 330
 17
 100
@@ -317183,7 +317219,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-578C
+578E
 330
 17
 100
@@ -317211,7 +317247,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5791
+5793
 330
 17
 100
@@ -317239,7 +317275,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-5796
+5798
 330
 17
 100
@@ -317267,7 +317303,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-579B
+579D
 330
 17
 100
@@ -317295,7 +317331,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-57A0
+57A2
 330
 17
 100
@@ -317323,7 +317359,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-57A5
+57A7
 330
 17
 100
@@ -317351,7 +317387,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-57AA
+57AC
 330
 17
 100
@@ -317379,7 +317415,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-57AF
+57B1
 330
 17
 100
@@ -317407,7 +317443,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-57B4
+57B6
 330
 17
 100
@@ -317435,7 +317471,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-57B9
+57BB
 330
 17
 100
@@ -317463,7 +317499,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-57BE
+57C0
 330
 17
 100
@@ -317491,7 +317527,7 @@ AcDbFaceRecord
   0
 VERTEX
   5
-57C3
+57C5
 330
 17
 100
@@ -317519,9 +317555,9 @@ AcDbFaceRecord
   0
 SEQEND
   5
-563D
+563F
 330
-563C
+563E
 100
 AcDbEntity
   8
@@ -317529,7 +317565,7 @@ STRUCTURE-PROPOSAL
   0
 TEXT
   5
-57C4
+57C6
 330
 17
 100
@@ -317559,7 +317595,7 @@ AcDbText
   0
 TEXT
   5
-57C5
+57C7
 330
 17
 100
@@ -317589,7 +317625,7 @@ AcDbText
   0
 TEXT
   5
-57C6
+57C8
 330
 17
 100
@@ -317619,7 +317655,7 @@ AcDbText
   0
 TEXT
   5
-57C7
+57C9
 330
 17
 100
@@ -318737,7 +318773,7 @@ CREATED_BY_EZDXF
   3
 WRITTEN_BY_EZDXF
 350
-57CA
+57CC
   0
 DICTIONARYVAR
   5
@@ -318749,7 +318785,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-27T19:43:55.933641+00:00
+1.4.5 @ 2026-12-27T20:09:51.065858+00:00
   0
 VISUALSTYLE
   5
@@ -319453,7 +319489,7 @@ X-Ray
   0
 DICTIONARYVAR
   5
-57CA
+57CC
 330
 2D
 100
@@ -319461,7 +319497,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-27T19:43:56.478973+00:00
+1.4.5 @ 2026-12-27T20:09:51.624535+00:00
   0
 ENDSEC
   0
