@@ -1,3 +1,3 @@
 # hillside-house
 
-Not in use.
+Locked. A password is needed to open this page.
