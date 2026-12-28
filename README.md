@@ -1,3 +1,3 @@
-# Hillside house
+# hillside-house
 
-Interactive 3D model of a house. Artist's impression, not for construction.
+Not in use.
